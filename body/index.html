@@ -83,6 +83,7 @@ input,select {display:block;width:100%;margin-bottom:10px}
     <button type="button" data-side="left" aria-pressed="true">左側の経穴</button>
     <button type="button" data-side="right" aria-pressed="false">右側の経穴</button>
   </div>
+  <div class="controls"><button id="latest-only" type="button" aria-pressed="false">今回追加した経穴だけ表示</button></div>
   <label for="find">経穴名・読み・番号で絞り込む</label>
   <input id="find" type="search" autocomplete="off" placeholder="内関、ないかん、PC6">
   <label for="point">座標候補のある経穴</label>
@@ -97,7 +98,7 @@ input,select {display:block;width:100%;margin-bottom:10px}
     <div class="controls" id="section-choices" aria-label="同じ断面の経穴" role="group" hidden></div>
     <details id="details" hidden><summary>候補座標と算出根拠</summary><p id="coords"></p><p class="muted" id="basis"></p></details>
   </div>
-  <p class="muted">背部・腹部・前腕・下肢など、既存の候補149点を収録しています。</p>
+  <p class="muted">背部・腹部・前腕・下肢など、座標候補195点を収録しています。今回の追加は23穴・46点です。</p>
   <p id="announce" role="status" class="sr-only"></p>
   <noscript><p>3D表示にはJavaScriptが必要です。</p></noscript>
 </section>

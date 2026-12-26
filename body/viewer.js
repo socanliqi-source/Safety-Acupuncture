@@ -24,6 +24,7 @@ let comparison = false;
 let panMode = false;
 let layer = "surface";
 let side = "left";
+let latestOnly = false;
 let width = 1;
 let height = 1;
 let dpr = 1;
@@ -195,7 +196,7 @@ function peers(point) {
 function drawMarkers(basis,k) {
   hits=[];
   const nearCodes=new Set(peers(selected).map(p=>id(p)));
-  const projections=records.map(p=>({ p, xy:project(p.xyz,basis,k) }));
+  const projections=records.filter(p=>!latestOnly||p.batch==="2026-12-27"||p===selected).map(p=>({ p, xy:project(p.xyz,basis,k) }));
   projections.sort((a,b)=>Number(a.p===selected)-Number(b.p===selected)||a.xy[2]-b.xy[2]);
   for(const {p,xy:[x,y,depth]} of projections){
     if(x<0||x>width||y<0||y>height)continue;
@@ -223,7 +224,7 @@ function draw() {
 
 function visibleRecords() {
   const query=el("find").value.normalize("NFKC").trim().toLowerCase();
-  return records.filter(p=>(p.side===side||p.side==="midline")&&
+  return records.filter(p=>(p.side===side||p.side==="midline")&&(!latestOnly||p.batch==="2026-12-27")&&
     [p.code,p.name,p.reading,regions[p.region]].some(v=>String(v||"").toLowerCase().includes(query)));
 }
 function refill(preferred=el("point").value) {
@@ -272,6 +273,7 @@ function focusOn(point,compare=false) {
   comparison=compare;
   if(point.side!=="midline") side=point.side;
   pressed("[data-side]","side",side);
+  if(latestOnly&&point.batch!=="2026-12-27")setLatestOnly(false);
   if(!visibleRecords().includes(point))el("find").value="";
   refill(id(point));
   center=[...point.xyz];
@@ -354,6 +356,13 @@ el("zoom-in").onclick=()=>zoomAt(1.24);
 el("zoom-out").onclick=()=>zoomAt(1/1.24);
 el("compare").onclick=()=>shortcut("PC6",true);
 el("pan").onclick=()=>{panMode=!panMode;el("pan").setAttribute("aria-pressed",String(panMode));};
+function setLatestOnly(value) {
+  latestOnly=value;
+  el("latest-only").setAttribute("aria-pressed",String(latestOnly));
+  refill();
+  schedule();
+}
+el("latest-only").onclick=()=>setLatestOnly(!latestOnly);
 el("find").addEventListener("input",()=>refill());
 el("point").addEventListener("change",()=>{const p=byId.get(el("point").value);if(p)focusOn(p);else el("focus").disabled=true;});
 el("focus").onclick=()=>{const p=byId.get(el("point").value);if(p)focusOn(p);};

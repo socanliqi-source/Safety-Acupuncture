@@ -271,7 +271,7 @@ for (const point of sortedPoints) {
   buttons.set(point.code,button);
   byId("choices").append(button);
 }
-byId("coverage").textContent = "前腕21穴と手関節・肘の参照3穴。各側の座標候補は11穴。";
+byId("coverage").textContent = "前腕21穴と手関節・肘の参照5穴。各側の座標候補は"+Object.keys(arm().points).length+"穴。";
 for (const button of document.querySelectorAll("[data-arm]")) button.onclick = () => selectSide(button.dataset.arm);
 for (const button of document.querySelectorAll("[data-layer]")) button.onclick = () => selectLayer(button.dataset.layer);
 for (const button of document.querySelectorAll("[data-view]")) button.onclick = () => setCamera(button.dataset.view);

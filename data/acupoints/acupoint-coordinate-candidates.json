@@ -5949,6 +5949,2390 @@
       "source_page": 220,
       "source_line": 3118,
       "evidence_level": "model_surface_candidate"
+    },
+    {
+      "point_code": "BL12",
+      "name_ja": "風門",
+      "side": "left",
+      "position_blender_world_m": [
+        0.032102,
+        0.1205356,
+        1.3926332
+      ],
+      "position_gltf_world_m": [
+        0.032102,
+        1.3926332,
+        -0.1205356
+      ],
+      "surface_object": "Interscapular region.l",
+      "method": "adjacent_spinous_tips_shared_z_back_surface_ray",
+      "reference": {
+        "level_id": "T2_spinous_inferior_level",
+        "upper_spinous_tip_blender_m": [
+          -0.0014725,
+          0.0892482,
+          1.4051466
+        ],
+        "lower_spinous_tip_blender_m": [
+          -0.0004174,
+          0.1004014,
+          1.3801199
+        ],
+        "shared_z_m": 1.3926333,
+        "lateral_cun": 1.5,
+        "transverse_m_per_cun": 0.021401308476924896,
+        "scapular_spine_medial_proxy_blender_m": {
+          "l": [
+            0.0642039,
+            0.1084463,
+            1.3211614
+          ],
+          "r": [
+            -0.0642039,
+            0.1084463,
+            1.3211614
+          ]
+        }
+      },
+      "note_ja": "既存の上下棘突起後端候補の中間高を共有。肩甲棘内端の近似による横幅を使用し、背側の体表に投影。",
+      "status": "candidate_unvalidated",
+      "origin": "computed_follow_up",
+      "source_page": 190,
+      "source_line": 2769,
+      "evidence_level": "model_surface_candidate",
+      "batch_date_local": "2026-12-27"
+    },
+    {
+      "point_code": "BL12",
+      "name_ja": "風門",
+      "side": "right",
+      "position_blender_world_m": [
+        -0.032102,
+        0.1205356,
+        1.3926332
+      ],
+      "position_gltf_world_m": [
+        -0.032102,
+        1.3926332,
+        -0.1205356
+      ],
+      "surface_object": "Interscapular region.r",
+      "method": "adjacent_spinous_tips_shared_z_back_surface_ray",
+      "reference": {
+        "level_id": "T2_spinous_inferior_level",
+        "upper_spinous_tip_blender_m": [
+          -0.0014725,
+          0.0892482,
+          1.4051466
+        ],
+        "lower_spinous_tip_blender_m": [
+          -0.0004174,
+          0.1004014,
+          1.3801199
+        ],
+        "shared_z_m": 1.3926333,
+        "lateral_cun": 1.5,
+        "transverse_m_per_cun": 0.021401308476924896,
+        "scapular_spine_medial_proxy_blender_m": {
+          "l": [
+            0.0642039,
+            0.1084463,
+            1.3211614
+          ],
+          "r": [
+            -0.0642039,
+            0.1084463,
+            1.3211614
+          ]
+        }
+      },
+      "note_ja": "既存の上下棘突起後端候補の中間高を共有。肩甲棘内端の近似による横幅を使用し、背側の体表に投影。",
+      "status": "candidate_unvalidated",
+      "origin": "computed_follow_up",
+      "source_page": 190,
+      "source_line": 2769,
+      "evidence_level": "model_surface_candidate",
+      "batch_date_local": "2026-12-27"
+    },
+    {
+      "point_code": "BL41",
+      "name_ja": "附分",
+      "side": "left",
+      "position_blender_world_m": [
+        0.0642039,
+        0.1248861,
+        1.3926332
+      ],
+      "position_gltf_world_m": [
+        0.0642039,
+        1.3926332,
+        -0.1248861
+      ],
+      "surface_object": "Scapular region.l",
+      "method": "adjacent_spinous_tips_shared_z_back_surface_ray",
+      "reference": {
+        "level_id": "T2_spinous_inferior_level",
+        "upper_spinous_tip_blender_m": [
+          -0.0014725,
+          0.0892482,
+          1.4051466
+        ],
+        "lower_spinous_tip_blender_m": [
+          -0.0004174,
+          0.1004014,
+          1.3801199
+        ],
+        "shared_z_m": 1.3926333,
+        "lateral_cun": 3,
+        "transverse_m_per_cun": 0.021401308476924896,
+        "scapular_spine_medial_proxy_blender_m": {
+          "l": [
+            0.0642039,
+            0.1084463,
+            1.3211614
+          ],
+          "r": [
+            -0.0642039,
+            0.1084463,
+            1.3211614
+          ]
+        }
+      },
+      "note_ja": "既存の上下棘突起後端候補の中間高を共有。肩甲棘内端の近似による横幅を使用し、背側の体表に投影。",
+      "status": "candidate_unvalidated",
+      "origin": "computed_follow_up",
+      "source_page": 210,
+      "source_line": 2992,
+      "evidence_level": "model_surface_candidate",
+      "batch_date_local": "2026-12-27"
+    },
+    {
+      "point_code": "BL41",
+      "name_ja": "附分",
+      "side": "right",
+      "position_blender_world_m": [
+        -0.0642039,
+        0.1248861,
+        1.3926332
+      ],
+      "position_gltf_world_m": [
+        -0.0642039,
+        1.3926332,
+        -0.1248861
+      ],
+      "surface_object": "Scapular region.r",
+      "method": "adjacent_spinous_tips_shared_z_back_surface_ray",
+      "reference": {
+        "level_id": "T2_spinous_inferior_level",
+        "upper_spinous_tip_blender_m": [
+          -0.0014725,
+          0.0892482,
+          1.4051466
+        ],
+        "lower_spinous_tip_blender_m": [
+          -0.0004174,
+          0.1004014,
+          1.3801199
+        ],
+        "shared_z_m": 1.3926333,
+        "lateral_cun": 3,
+        "transverse_m_per_cun": 0.021401308476924896,
+        "scapular_spine_medial_proxy_blender_m": {
+          "l": [
+            0.0642039,
+            0.1084463,
+            1.3211614
+          ],
+          "r": [
+            -0.0642039,
+            0.1084463,
+            1.3211614
+          ]
+        }
+      },
+      "note_ja": "既存の上下棘突起後端候補の中間高を共有。肩甲棘内端の近似による横幅を使用し、背側の体表に投影。",
+      "status": "candidate_unvalidated",
+      "origin": "computed_follow_up",
+      "source_page": 210,
+      "source_line": 2992,
+      "evidence_level": "model_surface_candidate",
+      "batch_date_local": "2026-12-27"
+    },
+    {
+      "point_code": "BL14",
+      "name_ja": "厥陰兪",
+      "side": "left",
+      "position_blender_world_m": [
+        0.032102,
+        0.1275134,
+        1.3435234
+      ],
+      "position_gltf_world_m": [
+        0.032102,
+        1.3435234,
+        -0.1275134
+      ],
+      "surface_object": "Interscapular region.l",
+      "method": "adjacent_spinous_tips_shared_z_back_surface_ray",
+      "reference": {
+        "level_id": "T4_spinous_inferior_level",
+        "upper_spinous_tip_blender_m": [
+          0.0003638,
+          0.1009212,
+          1.3611426
+        ],
+        "lower_spinous_tip_blender_m": [
+          1e-07,
+          0.0993425,
+          1.3259041
+        ],
+        "shared_z_m": 1.3435234,
+        "lateral_cun": 1.5,
+        "transverse_m_per_cun": 0.021401308476924896,
+        "scapular_spine_medial_proxy_blender_m": {
+          "l": [
+            0.0642039,
+            0.1084463,
+            1.3211614
+          ],
+          "r": [
+            -0.0642039,
+            0.1084463,
+            1.3211614
+          ]
+        }
+      },
+      "note_ja": "既存の上下棘突起後端候補の中間高を共有。肩甲棘内端の近似による横幅を使用し、背側の体表に投影。",
+      "status": "candidate_unvalidated",
+      "origin": "computed_follow_up",
+      "source_page": 190,
+      "source_line": 2780,
+      "evidence_level": "model_surface_candidate",
+      "batch_date_local": "2026-12-27"
+    },
+    {
+      "point_code": "BL14",
+      "name_ja": "厥陰兪",
+      "side": "right",
+      "position_blender_world_m": [
+        -0.032102,
+        0.1275134,
+        1.3435234
+      ],
+      "position_gltf_world_m": [
+        -0.032102,
+        1.3435234,
+        -0.1275134
+      ],
+      "surface_object": "Interscapular region.r",
+      "method": "adjacent_spinous_tips_shared_z_back_surface_ray",
+      "reference": {
+        "level_id": "T4_spinous_inferior_level",
+        "upper_spinous_tip_blender_m": [
+          0.0003638,
+          0.1009212,
+          1.3611426
+        ],
+        "lower_spinous_tip_blender_m": [
+          1e-07,
+          0.0993425,
+          1.3259041
+        ],
+        "shared_z_m": 1.3435234,
+        "lateral_cun": 1.5,
+        "transverse_m_per_cun": 0.021401308476924896,
+        "scapular_spine_medial_proxy_blender_m": {
+          "l": [
+            0.0642039,
+            0.1084463,
+            1.3211614
+          ],
+          "r": [
+            -0.0642039,
+            0.1084463,
+            1.3211614
+          ]
+        }
+      },
+      "note_ja": "既存の上下棘突起後端候補の中間高を共有。肩甲棘内端の近似による横幅を使用し、背側の体表に投影。",
+      "status": "candidate_unvalidated",
+      "origin": "computed_follow_up",
+      "source_page": 190,
+      "source_line": 2780,
+      "evidence_level": "model_surface_candidate",
+      "batch_date_local": "2026-12-27"
+    },
+    {
+      "point_code": "BL43",
+      "name_ja": "膏肓",
+      "side": "left",
+      "position_blender_world_m": [
+        0.0642039,
+        0.1346968,
+        1.3435234
+      ],
+      "position_gltf_world_m": [
+        0.0642039,
+        1.3435234,
+        -0.1346968
+      ],
+      "surface_object": "Scapular region.l",
+      "method": "adjacent_spinous_tips_shared_z_back_surface_ray",
+      "reference": {
+        "level_id": "T4_spinous_inferior_level",
+        "upper_spinous_tip_blender_m": [
+          0.0003638,
+          0.1009212,
+          1.3611426
+        ],
+        "lower_spinous_tip_blender_m": [
+          1e-07,
+          0.0993425,
+          1.3259041
+        ],
+        "shared_z_m": 1.3435234,
+        "lateral_cun": 3,
+        "transverse_m_per_cun": 0.021401308476924896,
+        "scapular_spine_medial_proxy_blender_m": {
+          "l": [
+            0.0642039,
+            0.1084463,
+            1.3211614
+          ],
+          "r": [
+            -0.0642039,
+            0.1084463,
+            1.3211614
+          ]
+        }
+      },
+      "note_ja": "既存の上下棘突起後端候補の中間高を共有。肩甲棘内端の近似による横幅を使用し、背側の体表に投影。",
+      "status": "candidate_unvalidated",
+      "origin": "computed_follow_up",
+      "source_page": 210,
+      "source_line": 3006,
+      "evidence_level": "model_surface_candidate",
+      "batch_date_local": "2026-12-27"
+    },
+    {
+      "point_code": "BL43",
+      "name_ja": "膏肓",
+      "side": "right",
+      "position_blender_world_m": [
+        -0.0642039,
+        0.1346968,
+        1.3435234
+      ],
+      "position_gltf_world_m": [
+        -0.0642039,
+        1.3435234,
+        -0.1346968
+      ],
+      "surface_object": "Scapular region.r",
+      "method": "adjacent_spinous_tips_shared_z_back_surface_ray",
+      "reference": {
+        "level_id": "T4_spinous_inferior_level",
+        "upper_spinous_tip_blender_m": [
+          0.0003638,
+          0.1009212,
+          1.3611426
+        ],
+        "lower_spinous_tip_blender_m": [
+          1e-07,
+          0.0993425,
+          1.3259041
+        ],
+        "shared_z_m": 1.3435234,
+        "lateral_cun": 3,
+        "transverse_m_per_cun": 0.021401308476924896,
+        "scapular_spine_medial_proxy_blender_m": {
+          "l": [
+            0.0642039,
+            0.1084463,
+            1.3211614
+          ],
+          "r": [
+            -0.0642039,
+            0.1084463,
+            1.3211614
+          ]
+        }
+      },
+      "note_ja": "既存の上下棘突起後端候補の中間高を共有。肩甲棘内端の近似による横幅を使用し、背側の体表に投影。",
+      "status": "candidate_unvalidated",
+      "origin": "computed_follow_up",
+      "source_page": 210,
+      "source_line": 3006,
+      "evidence_level": "model_surface_candidate",
+      "batch_date_local": "2026-12-27"
+    },
+    {
+      "point_code": "BL21",
+      "name_ja": "胃兪",
+      "side": "left",
+      "position_blender_world_m": [
+        0.032102,
+        0.0989856,
+        1.1041307
+      ],
+      "position_gltf_world_m": [
+        0.032102,
+        1.1041307,
+        -0.0989856
+      ],
+      "surface_object": "Lumbar region.l",
+      "method": "adjacent_spinous_tips_shared_z_back_surface_ray",
+      "reference": {
+        "level_id": "T12_spinous_inferior_level",
+        "upper_spinous_tip_blender_m": [
+          -0.0,
+          0.0770843,
+          1.1199929
+        ],
+        "lower_spinous_tip_blender_m": [
+          -0.0001512,
+          0.0707736,
+          1.0882688
+        ],
+        "shared_z_m": 1.1041308,
+        "lateral_cun": 1.5,
+        "transverse_m_per_cun": 0.021401308476924896,
+        "scapular_spine_medial_proxy_blender_m": {
+          "l": [
+            0.0642039,
+            0.1084463,
+            1.3211614
+          ],
+          "r": [
+            -0.0642039,
+            0.1084463,
+            1.3211614
+          ]
+        }
+      },
+      "note_ja": "既存の上下棘突起後端候補の中間高を共有。肩甲棘内端の近似による横幅を使用し、背側の体表に投影。",
+      "status": "candidate_unvalidated",
+      "origin": "computed_follow_up",
+      "source_page": 196,
+      "source_line": 2837,
+      "evidence_level": "model_surface_candidate",
+      "batch_date_local": "2026-12-27"
+    },
+    {
+      "point_code": "BL21",
+      "name_ja": "胃兪",
+      "side": "right",
+      "position_blender_world_m": [
+        -0.032102,
+        0.0989856,
+        1.1041307
+      ],
+      "position_gltf_world_m": [
+        -0.032102,
+        1.1041307,
+        -0.0989856
+      ],
+      "surface_object": "Lumbar region.r",
+      "method": "adjacent_spinous_tips_shared_z_back_surface_ray",
+      "reference": {
+        "level_id": "T12_spinous_inferior_level",
+        "upper_spinous_tip_blender_m": [
+          -0.0,
+          0.0770843,
+          1.1199929
+        ],
+        "lower_spinous_tip_blender_m": [
+          -0.0001512,
+          0.0707736,
+          1.0882688
+        ],
+        "shared_z_m": 1.1041308,
+        "lateral_cun": 1.5,
+        "transverse_m_per_cun": 0.021401308476924896,
+        "scapular_spine_medial_proxy_blender_m": {
+          "l": [
+            0.0642039,
+            0.1084463,
+            1.3211614
+          ],
+          "r": [
+            -0.0642039,
+            0.1084463,
+            1.3211614
+          ]
+        }
+      },
+      "note_ja": "既存の上下棘突起後端候補の中間高を共有。肩甲棘内端の近似による横幅を使用し、背側の体表に投影。",
+      "status": "candidate_unvalidated",
+      "origin": "computed_follow_up",
+      "source_page": 196,
+      "source_line": 2837,
+      "evidence_level": "model_surface_candidate",
+      "batch_date_local": "2026-12-27"
+    },
+    {
+      "point_code": "BL50",
+      "name_ja": "胃倉",
+      "side": "left",
+      "position_blender_world_m": [
+        0.0642039,
+        0.0992246,
+        1.1041307
+      ],
+      "position_gltf_world_m": [
+        0.0642039,
+        1.1041307,
+        -0.0992246
+      ],
+      "surface_object": "Lumbar region.l",
+      "method": "adjacent_spinous_tips_shared_z_back_surface_ray",
+      "reference": {
+        "level_id": "T12_spinous_inferior_level",
+        "upper_spinous_tip_blender_m": [
+          -0.0,
+          0.0770843,
+          1.1199929
+        ],
+        "lower_spinous_tip_blender_m": [
+          -0.0001512,
+          0.0707736,
+          1.0882688
+        ],
+        "shared_z_m": 1.1041308,
+        "lateral_cun": 3,
+        "transverse_m_per_cun": 0.021401308476924896,
+        "scapular_spine_medial_proxy_blender_m": {
+          "l": [
+            0.0642039,
+            0.1084463,
+            1.3211614
+          ],
+          "r": [
+            -0.0642039,
+            0.1084463,
+            1.3211614
+          ]
+        }
+      },
+      "note_ja": "既存の上下棘突起後端候補の中間高を共有。肩甲棘内端の近似による横幅を使用し、背側の体表に投影。",
+      "status": "candidate_unvalidated",
+      "origin": "computed_follow_up",
+      "source_page": 214,
+      "source_line": 3053,
+      "evidence_level": "model_surface_candidate",
+      "batch_date_local": "2026-12-27"
+    },
+    {
+      "point_code": "BL50",
+      "name_ja": "胃倉",
+      "side": "right",
+      "position_blender_world_m": [
+        -0.0642039,
+        0.0992246,
+        1.1041307
+      ],
+      "position_gltf_world_m": [
+        -0.0642039,
+        1.1041307,
+        -0.0992246
+      ],
+      "surface_object": "Lumbar region.r",
+      "method": "adjacent_spinous_tips_shared_z_back_surface_ray",
+      "reference": {
+        "level_id": "T12_spinous_inferior_level",
+        "upper_spinous_tip_blender_m": [
+          -0.0,
+          0.0770843,
+          1.1199929
+        ],
+        "lower_spinous_tip_blender_m": [
+          -0.0001512,
+          0.0707736,
+          1.0882688
+        ],
+        "shared_z_m": 1.1041308,
+        "lateral_cun": 3,
+        "transverse_m_per_cun": 0.021401308476924896,
+        "scapular_spine_medial_proxy_blender_m": {
+          "l": [
+            0.0642039,
+            0.1084463,
+            1.3211614
+          ],
+          "r": [
+            -0.0642039,
+            0.1084463,
+            1.3211614
+          ]
+        }
+      },
+      "note_ja": "既存の上下棘突起後端候補の中間高を共有。肩甲棘内端の近似による横幅を使用し、背側の体表に投影。",
+      "status": "candidate_unvalidated",
+      "origin": "computed_follow_up",
+      "source_page": 214,
+      "source_line": 3053,
+      "evidence_level": "model_surface_candidate",
+      "batch_date_local": "2026-12-27"
+    },
+    {
+      "point_code": "BL24",
+      "name_ja": "気海兪",
+      "side": "left",
+      "position_blender_world_m": [
+        0.032102,
+        0.0950101,
+        1.0169623
+      ],
+      "position_gltf_world_m": [
+        0.032102,
+        1.0169623,
+        -0.0950101
+      ],
+      "surface_object": "Lumbar region.l",
+      "method": "adjacent_spinous_tips_shared_z_back_surface_ray",
+      "reference": {
+        "level_id": "L3_spinous_inferior_level",
+        "upper_spinous_tip_blender_m": [
+          1.03e-05,
+          0.065642,
+          1.0299336
+        ],
+        "lower_spinous_tip_blender_m": [
+          0.0,
+          0.0662188,
+          1.0039911
+        ],
+        "shared_z_m": 1.0169623,
+        "lateral_cun": 1.5,
+        "transverse_m_per_cun": 0.021401308476924896,
+        "scapular_spine_medial_proxy_blender_m": {
+          "l": [
+            0.0642039,
+            0.1084463,
+            1.3211614
+          ],
+          "r": [
+            -0.0642039,
+            0.1084463,
+            1.3211614
+          ]
+        }
+      },
+      "note_ja": "既存の上下棘突起後端候補の中間高を共有。肩甲棘内端の近似による横幅を使用し、背側の体表に投影。",
+      "status": "candidate_unvalidated",
+      "origin": "computed_follow_up",
+      "source_page": 198,
+      "source_line": 2860,
+      "evidence_level": "model_surface_candidate",
+      "batch_date_local": "2026-12-27"
+    },
+    {
+      "point_code": "BL24",
+      "name_ja": "気海兪",
+      "side": "right",
+      "position_blender_world_m": [
+        -0.032102,
+        0.0950101,
+        1.0169623
+      ],
+      "position_gltf_world_m": [
+        -0.032102,
+        1.0169623,
+        -0.0950101
+      ],
+      "surface_object": "Lumbar region.r",
+      "method": "adjacent_spinous_tips_shared_z_back_surface_ray",
+      "reference": {
+        "level_id": "L3_spinous_inferior_level",
+        "upper_spinous_tip_blender_m": [
+          1.03e-05,
+          0.065642,
+          1.0299336
+        ],
+        "lower_spinous_tip_blender_m": [
+          0.0,
+          0.0662188,
+          1.0039911
+        ],
+        "shared_z_m": 1.0169623,
+        "lateral_cun": 1.5,
+        "transverse_m_per_cun": 0.021401308476924896,
+        "scapular_spine_medial_proxy_blender_m": {
+          "l": [
+            0.0642039,
+            0.1084463,
+            1.3211614
+          ],
+          "r": [
+            -0.0642039,
+            0.1084463,
+            1.3211614
+          ]
+        }
+      },
+      "note_ja": "既存の上下棘突起後端候補の中間高を共有。肩甲棘内端の近似による横幅を使用し、背側の体表に投影。",
+      "status": "candidate_unvalidated",
+      "origin": "computed_follow_up",
+      "source_page": 198,
+      "source_line": 2860,
+      "evidence_level": "model_surface_candidate",
+      "batch_date_local": "2026-12-27"
+    },
+    {
+      "point_code": "LI11",
+      "name_ja": "曲池",
+      "side": "left",
+      "position_blender_world_m": [
+        0.2344007,
+        0.0081242,
+        1.1288015
+      ],
+      "position_gltf_world_m": [
+        0.2344007,
+        1.1288015,
+        -0.0081242
+      ],
+      "surface_object": "Cubital fossa.l",
+      "method": "cubital_section_lu5_lateral_epicondyle_midpoint",
+      "reference": {
+        "from_wrist_cun": 12,
+        "wrist_origin_blender_m": [
+          0.2645805,
+          -0.0141601,
+          0.8562149
+        ],
+        "elbow_origin_blender_m": [
+          0.2204982,
+          0.0049678,
+          1.1267594
+        ],
+        "section_center_blender_m": [
+          0.2204982,
+          0.0049678,
+          1.1267594
+        ],
+        "axis_to_elbow": [
+          -0.1604282,
+          0.069612,
+          0.9845898
+        ],
+        "LU5_blender_m": [
+          0.2273551,
+          0.0060705,
+          1.1277987
+        ],
+        "humeral_lateral_epicondyle_blender_m": [
+          0.2486873,
+          0.043884,
+          1.112909
+        ]
+      },
+      "note_ja": "尺沢候補と外側上顆候補の中間を肘側の共有断面へ移し、肘前外側の体表へ投影。",
+      "status": "candidate_unvalidated",
+      "origin": "computed_follow_up",
+      "source_page": 92,
+      "source_line": 1620,
+      "evidence_level": "model_surface_candidate",
+      "batch_date_local": "2026-12-27"
+    },
+    {
+      "point_code": "LU7",
+      "name_ja": "列欠",
+      "side": "left",
+      "position_blender_world_m": [
+        0.2873709,
+        -0.0145064,
+        0.8948377
+      ],
+      "position_gltf_world_m": [
+        0.2873709,
+        0.8948377,
+        0.0145064
+      ],
+      "surface_object": "Lateral border of forearm.l",
+      "method": "shared_forearm_section_tendon_gap",
+      "reference": {
+        "from_wrist_cun": 1.5,
+        "wrist_origin_blender_m": [
+          0.2645805,
+          -0.0141601,
+          0.8562149
+        ],
+        "elbow_origin_blender_m": [
+          0.2204982,
+          0.0049678,
+          1.1267594
+        ],
+        "section_center_blender_m": [
+          0.2590702,
+          -0.0117691,
+          0.8900329
+        ],
+        "axis_to_elbow": [
+          -0.1604282,
+          0.069612,
+          0.9845898
+        ],
+        "structures": [
+          "Abductor pollicis longus",
+          "Extensor pollicis brevis"
+        ],
+        "transverse_extents_m": [
+          [
+            0.015372854890301824,
+            0.020888352009933442
+          ],
+          [
+            0.004402386413858039,
+            0.014597365239751525
+          ]
+        ]
+      },
+      "note_ja": "指定断面の腱・筋間を体表に投影。会宗は尺骨橈側縁との対応も照合。",
+      "status": "candidate_unvalidated",
+      "origin": "computed_follow_up",
+      "source_page": 78,
+      "source_line": 1464,
+      "evidence_level": "model_surface_candidate",
+      "batch_date_local": "2026-12-27"
+    },
+    {
+      "point_code": "TE7",
+      "name_ja": "会宗",
+      "side": "left",
+      "position_blender_world_m": [
+        0.2397479,
+        0.0228919,
+        0.9193189
+      ],
+      "position_gltf_world_m": [
+        0.2397479,
+        0.9193189,
+        -0.0228919
+      ],
+      "surface_object": "Posterior region of forearm.l",
+      "method": "shared_forearm_section_tendon_gap",
+      "reference": {
+        "from_wrist_cun": 3,
+        "wrist_origin_blender_m": [
+          0.2645805,
+          -0.0141601,
+          0.8562149
+        ],
+        "elbow_origin_blender_m": [
+          0.2204982,
+          0.0049678,
+          1.1267594
+        ],
+        "section_center_blender_m": [
+          0.2535599,
+          -0.0093781,
+          0.923851
+        ],
+        "axis_to_elbow": [
+          -0.1604282,
+          0.069612,
+          0.9845898
+        ],
+        "structures": [
+          "Extensor digiti minimi",
+          "Ulnar head of extensor carpi ulnaris"
+        ],
+        "transverse_extents_m": [
+          [
+            -0.011579025944229215,
+            -0.0036822244292125106
+          ],
+          [
+            -0.024059449788182974,
+            -0.01714321388863027
+          ]
+        ]
+      },
+      "note_ja": "指定断面の腱・筋間を体表に投影。会宗は尺骨橈側縁との対応も照合。",
+      "status": "candidate_unvalidated",
+      "origin": "computed_follow_up",
+      "source_page": 264,
+      "source_line": 3637,
+      "evidence_level": "model_surface_candidate",
+      "batch_date_local": "2026-12-27"
+    },
+    {
+      "point_code": "LU8",
+      "name_ja": "経渠",
+      "side": "left",
+      "position_blender_world_m": [
+        0.2836967,
+        -0.0263017,
+        0.8834447
+      ],
+      "position_gltf_world_m": [
+        0.2836967,
+        0.8834447,
+        0.0263017
+      ],
+      "surface_object": "Anterior region of forearm.l",
+      "method": "distal_radius_radial_artery_interval_surface",
+      "reference": {
+        "from_wrist_cun": 1,
+        "wrist_origin_blender_m": [
+          0.2645805,
+          -0.0141601,
+          0.8562149
+        ],
+        "elbow_origin_blender_m": [
+          0.2204982,
+          0.0049678,
+          1.1267594
+        ],
+        "section_center_blender_m": [
+          0.260907,
+          -0.0125661,
+          0.8787603
+        ],
+        "axis_to_elbow": [
+          -0.1604282,
+          0.069612,
+          0.9845898
+        ],
+        "radial_rim_blender_m": [
+          0.282999,
+          -0.0121688,
+          0.8823318
+        ],
+        "radial_artery_blender_m": [
+          0.2721095,
+          -0.0209927,
+          0.8811814
+        ]
+      },
+      "note_ja": "共通1寸断面で橈骨橈側の突出点と橈骨動脈の間を、前腕前外側の体表へ投影。",
+      "status": "candidate_unvalidated",
+      "origin": "computed_follow_up",
+      "source_page": 80,
+      "source_line": 1475,
+      "evidence_level": "model_surface_candidate",
+      "batch_date_local": "2026-12-27"
+    },
+    {
+      "point_code": "HT6",
+      "name_ja": "陰郄",
+      "side": "left",
+      "position_blender_world_m": [
+        0.2414551,
+        -0.0311443,
+        0.865276
+      ],
+      "position_gltf_world_m": [
+        0.2414551,
+        0.865276,
+        0.0311443
+      ],
+      "surface_object": "Anterior region of forearm.l",
+      "method": "flexor_carpi_ulnaris_radial_edge_common_plane",
+      "reference": {
+        "from_wrist_cun": 0.5,
+        "wrist_origin_blender_m": [
+          0.2645805,
+          -0.0141601,
+          0.8562149
+        ],
+        "elbow_origin_blender_m": [
+          0.2204982,
+          0.0049678,
+          1.1267594
+        ],
+        "section_center_blender_m": [
+          0.2627437,
+          -0.0133631,
+          0.8674875
+        ],
+        "axis_to_elbow": [
+          -0.1604282,
+          0.069612,
+          0.9845898
+        ],
+        "fcu_model_object": "Humeral head of flexor carpi ulnaris.l",
+        "fcu_radial_edge_blender_m": [
+          0.2428554,
+          -0.0233943,
+          0.8649562
+        ],
+        "proxy_radial_offset_m": 0.001
+      },
+      "note_ja": "尺側手根屈筋の遠位メッシュの橈側縁を体表へ投影。尺骨頭や豆状骨による高さの照合は未検証。",
+      "status": "candidate_unvalidated",
+      "origin": "computed_follow_up",
+      "source_page": 158,
+      "source_line": 2364,
+      "evidence_level": "model_surface_candidate",
+      "batch_date_local": "2026-12-27"
+    },
+    {
+      "point_code": "HT5",
+      "name_ja": "通里",
+      "side": "left",
+      "position_blender_world_m": [
+        0.2392627,
+        -0.0285025,
+        0.8763604
+      ],
+      "position_gltf_world_m": [
+        0.2392627,
+        0.8763604,
+        0.0285025
+      ],
+      "surface_object": "Anterior region of forearm.l",
+      "method": "flexor_carpi_ulnaris_radial_edge_common_plane",
+      "reference": {
+        "from_wrist_cun": 1,
+        "wrist_origin_blender_m": [
+          0.2645805,
+          -0.0141601,
+          0.8562149
+        ],
+        "elbow_origin_blender_m": [
+          0.2204982,
+          0.0049678,
+          1.1267594
+        ],
+        "section_center_blender_m": [
+          0.260907,
+          -0.0125661,
+          0.8787603
+        ],
+        "axis_to_elbow": [
+          -0.1604282,
+          0.069612,
+          0.9845898
+        ],
+        "fcu_model_object": "Humeral head of flexor carpi ulnaris.l",
+        "fcu_radial_edge_blender_m": [
+          0.2416656,
+          -0.017498,
+          0.8759738
+        ],
+        "proxy_radial_offset_m": 0.001
+      },
+      "note_ja": "尺側手根屈筋の遠位メッシュの橈側縁を体表へ投影。尺骨頭や豆状骨による高さの照合は未検証。",
+      "status": "candidate_unvalidated",
+      "origin": "computed_follow_up",
+      "source_page": 158,
+      "source_line": 2358,
+      "evidence_level": "model_surface_candidate",
+      "batch_date_local": "2026-12-27"
+    },
+    {
+      "point_code": "HT4",
+      "name_ja": "霊道",
+      "side": "left",
+      "position_blender_world_m": [
+        0.2373621,
+        -0.026774,
+        0.8875567
+      ],
+      "position_gltf_world_m": [
+        0.2373621,
+        0.8875567,
+        0.026774
+      ],
+      "surface_object": "Anterior region of forearm.l",
+      "method": "flexor_carpi_ulnaris_radial_edge_common_plane",
+      "reference": {
+        "from_wrist_cun": 1.5,
+        "wrist_origin_blender_m": [
+          0.2645805,
+          -0.0141601,
+          0.8562149
+        ],
+        "elbow_origin_blender_m": [
+          0.2204982,
+          0.0049678,
+          1.1267594
+        ],
+        "section_center_blender_m": [
+          0.2590702,
+          -0.0117691,
+          0.8900329
+        ],
+        "axis_to_elbow": [
+          -0.1604282,
+          0.069612,
+          0.9845898
+        ],
+        "fcu_model_object": "Humeral head of flexor carpi ulnaris.l",
+        "fcu_radial_edge_blender_m": [
+          0.2399801,
+          -0.0150711,
+          0.8871559
+        ],
+        "proxy_radial_offset_m": 0.001
+      },
+      "note_ja": "尺側手根屈筋の遠位メッシュの橈側縁を体表へ投影。尺骨頭や豆状骨による高さの照合は未検証。",
+      "status": "candidate_unvalidated",
+      "origin": "computed_follow_up",
+      "source_page": 156,
+      "source_line": 2347,
+      "evidence_level": "model_surface_candidate",
+      "batch_date_local": "2026-12-27"
+    },
+    {
+      "point_code": "HT7",
+      "name_ja": "神門",
+      "side": "left",
+      "position_blender_world_m": [
+        0.2450674,
+        -0.0369417,
+        0.8546461
+      ],
+      "position_gltf_world_m": [
+        0.2450674,
+        0.8546461,
+        0.0369417
+      ],
+      "surface_object": "Anterior region of wrist.l",
+      "method": "flexor_carpi_ulnaris_radial_edge_common_plane",
+      "reference": {
+        "from_wrist_cun": 0,
+        "wrist_origin_blender_m": [
+          0.2645805,
+          -0.0141601,
+          0.8562149
+        ],
+        "elbow_origin_blender_m": [
+          0.2204982,
+          0.0049678,
+          1.1267594
+        ],
+        "section_center_blender_m": [
+          0.2645805,
+          -0.0141601,
+          0.8562149
+        ],
+        "axis_to_elbow": [
+          -0.1604282,
+          0.069612,
+          0.9845898
+        ],
+        "fcu_model_object": "Humeral head of flexor carpi ulnaris.l",
+        "fcu_radial_edge_blender_m": [
+          0.2454742,
+          -0.0324171,
+          0.8543925
+        ],
+        "proxy_radial_offset_m": 0.001
+      },
+      "note_ja": "尺側手根屈筋の遠位メッシュの橈側縁を体表へ投影。尺骨頭や豆状骨による高さの照合は未検証。",
+      "status": "candidate_unvalidated",
+      "origin": "computed_follow_up",
+      "source_page": 158,
+      "source_line": 2370,
+      "evidence_level": "model_surface_candidate",
+      "batch_date_local": "2026-12-27"
+    },
+    {
+      "point_code": "SI8",
+      "name_ja": "小海",
+      "side": "left",
+      "position_blender_world_m": [
+        0.1904534,
+        0.0680508,
+        1.1044698
+      ],
+      "position_gltf_world_m": [
+        0.1904534,
+        1.1044698,
+        -0.0680508
+      ],
+      "surface_object": "Posterior region of elbow.l",
+      "method": "olecranon_medial_epicondyle_interval_skin",
+      "reference": {
+        "olecranon_blender_m": [
+          0.2140591,
+          0.055271,
+          1.1051347
+        ],
+        "medial_epicondyle_blender_m": [
+          0.1840408,
+          0.0361188,
+          1.1097674
+        ]
+      },
+      "note_ja": "肘頭と上腕骨内側上顆の間を後内側体表に投影。尺骨神経溝の触診条件は未検証。",
+      "status": "candidate_unvalidated",
+      "origin": "computed_follow_up",
+      "source_page": 170,
+      "source_line": 2496,
+      "evidence_level": "model_surface_candidate",
+      "batch_date_local": "2026-12-27"
+    },
+    {
+      "point_code": "LI11",
+      "name_ja": "曲池",
+      "side": "right",
+      "position_blender_world_m": [
+        -0.2343999,
+        0.0081241,
+        1.1288025
+      ],
+      "position_gltf_world_m": [
+        -0.2343999,
+        1.1288025,
+        -0.0081241
+      ],
+      "surface_object": "Cubital fossa.r",
+      "method": "cubital_section_lu5_lateral_epicondyle_midpoint",
+      "reference": {
+        "from_wrist_cun": 12,
+        "wrist_origin_blender_m": [
+          -0.2646023,
+          -0.0141619,
+          0.856218
+        ],
+        "elbow_origin_blender_m": [
+          -0.2204982,
+          0.0049678,
+          1.1267594
+        ],
+        "section_center_blender_m": [
+          -0.2204982,
+          0.0049678,
+          1.1267594
+        ],
+        "axis_to_elbow": [
+          0.1605072,
+          0.0696184,
+          0.9845763
+        ],
+        "LU5_blender_m": [
+          -0.227355,
+          0.0060704,
+          1.1277993
+        ],
+        "humeral_lateral_epicondyle_blender_m": [
+          -0.2486873,
+          0.043884,
+          1.112909
+        ]
+      },
+      "note_ja": "尺沢候補と外側上顆候補の中間を肘側の共有断面へ移し、肘前外側の体表へ投影。",
+      "status": "candidate_unvalidated",
+      "origin": "computed_follow_up",
+      "source_page": 92,
+      "source_line": 1620,
+      "evidence_level": "model_surface_candidate",
+      "batch_date_local": "2026-12-27"
+    },
+    {
+      "point_code": "LU7",
+      "name_ja": "列欠",
+      "side": "right",
+      "position_blender_world_m": [
+        -0.2873703,
+        -0.014508,
+        0.8948396
+      ],
+      "position_gltf_world_m": [
+        -0.2873703,
+        0.8948396,
+        0.014508
+      ],
+      "surface_object": "Lateral border of forearm.r",
+      "method": "shared_forearm_section_tendon_gap",
+      "reference": {
+        "from_wrist_cun": 1.5,
+        "wrist_origin_blender_m": [
+          -0.2646023,
+          -0.0141619,
+          0.856218
+        ],
+        "elbow_origin_blender_m": [
+          -0.2204982,
+          0.0049678,
+          1.1267594
+        ],
+        "section_center_blender_m": [
+          -0.2590893,
+          -0.0117707,
+          0.8900356
+        ],
+        "axis_to_elbow": [
+          0.1605072,
+          0.0696184,
+          0.9845763
+        ],
+        "structures": [
+          "Abductor pollicis longus",
+          "Extensor pollicis brevis"
+        ],
+        "transverse_extents_m": [
+          [
+            0.015353342852904461,
+            0.02086892956867814
+          ],
+          [
+            0.004383262585179182,
+            0.014578014001017436
+          ]
+        ]
+      },
+      "note_ja": "指定断面の腱・筋間を体表に投影。会宗は尺骨橈側縁との対応も照合。",
+      "status": "candidate_unvalidated",
+      "origin": "computed_follow_up",
+      "source_page": 78,
+      "source_line": 1464,
+      "evidence_level": "model_surface_candidate",
+      "batch_date_local": "2026-12-27"
+    },
+    {
+      "point_code": "TE7",
+      "name_ja": "会宗",
+      "side": "right",
+      "position_blender_world_m": [
+        -0.239748,
+        0.0228913,
+        0.9193172
+      ],
+      "position_gltf_world_m": [
+        -0.239748,
+        0.9193172,
+        -0.0228913
+      ],
+      "surface_object": "Posterior region of forearm.r",
+      "method": "shared_forearm_section_tendon_gap",
+      "reference": {
+        "from_wrist_cun": 3,
+        "wrist_origin_blender_m": [
+          -0.2646023,
+          -0.0141619,
+          0.856218
+        ],
+        "elbow_origin_blender_m": [
+          -0.2204982,
+          0.0049678,
+          1.1267594
+        ],
+        "section_center_blender_m": [
+          -0.2535763,
+          -0.0093795,
+          0.9238533
+        ],
+        "axis_to_elbow": [
+          0.1605072,
+          0.0696184,
+          0.9845763
+        ],
+        "structures": [
+          "Extensor digiti minimi",
+          "Ulnar head of extensor carpi ulnaris"
+        ],
+        "transverse_extents_m": [
+          [
+            -0.011595947900786996,
+            -0.0036989842483308166
+          ],
+          [
+            -0.024075880937743932,
+            -0.01715998601866886
+          ]
+        ]
+      },
+      "note_ja": "指定断面の腱・筋間を体表に投影。会宗は尺骨橈側縁との対応も照合。",
+      "status": "candidate_unvalidated",
+      "origin": "computed_follow_up",
+      "source_page": 264,
+      "source_line": 3637,
+      "evidence_level": "model_surface_candidate",
+      "batch_date_local": "2026-12-27"
+    },
+    {
+      "point_code": "LU8",
+      "name_ja": "経渠",
+      "side": "right",
+      "position_blender_world_m": [
+        -0.2836963,
+        -0.0263014,
+        0.8834461
+      ],
+      "position_gltf_world_m": [
+        -0.2836963,
+        0.8834461,
+        0.0263014
+      ],
+      "surface_object": "Anterior region of forearm.r",
+      "method": "distal_radius_radial_artery_interval_surface",
+      "reference": {
+        "from_wrist_cun": 1,
+        "wrist_origin_blender_m": [
+          -0.2646023,
+          -0.0141619,
+          0.856218
+        ],
+        "elbow_origin_blender_m": [
+          -0.2204982,
+          0.0049678,
+          1.1267594
+        ],
+        "section_center_blender_m": [
+          -0.260927,
+          -0.0125678,
+          0.8787631
+        ],
+        "axis_to_elbow": [
+          0.1605072,
+          0.0696184,
+          0.9845763
+        ],
+        "radial_rim_blender_m": [
+          -0.2829984,
+          -0.0121678,
+          0.8823329
+        ],
+        "radial_artery_blender_m": [
+          -0.2721094,
+          -0.0209927,
+          0.8811818
+        ]
+      },
+      "note_ja": "共通1寸断面で橈骨橈側の突出点と橈骨動脈の間を、前腕前外側の体表へ投影。",
+      "status": "candidate_unvalidated",
+      "origin": "computed_follow_up",
+      "source_page": 80,
+      "source_line": 1475,
+      "evidence_level": "model_surface_candidate",
+      "batch_date_local": "2026-12-27"
+    },
+    {
+      "point_code": "HT6",
+      "name_ja": "陰郄",
+      "side": "right",
+      "position_blender_world_m": [
+        -0.2414554,
+        -0.031145,
+        0.8652739
+      ],
+      "position_gltf_world_m": [
+        -0.2414554,
+        0.8652739,
+        0.031145
+      ],
+      "surface_object": "Anterior region of forearm.r",
+      "method": "flexor_carpi_ulnaris_radial_edge_common_plane",
+      "reference": {
+        "from_wrist_cun": 0.5,
+        "wrist_origin_blender_m": [
+          -0.2646023,
+          -0.0141619,
+          0.856218
+        ],
+        "elbow_origin_blender_m": [
+          -0.2204982,
+          0.0049678,
+          1.1267594
+        ],
+        "section_center_blender_m": [
+          -0.2627646,
+          -0.0133648,
+          0.8674905
+        ],
+        "axis_to_elbow": [
+          0.1605072,
+          0.0696184,
+          0.9845763
+        ],
+        "fcu_model_object": "Humeral head of flexor carpi ulnaris.r",
+        "fcu_radial_edge_blender_m": [
+          -0.2428556,
+          -0.0233954,
+          0.8649542
+        ],
+        "proxy_radial_offset_m": 0.001
+      },
+      "note_ja": "尺側手根屈筋の遠位メッシュの橈側縁を体表へ投影。尺骨頭や豆状骨による高さの照合は未検証。",
+      "status": "candidate_unvalidated",
+      "origin": "computed_follow_up",
+      "source_page": 158,
+      "source_line": 2364,
+      "evidence_level": "model_surface_candidate",
+      "batch_date_local": "2026-12-27"
+    },
+    {
+      "point_code": "HT5",
+      "name_ja": "通里",
+      "side": "right",
+      "position_blender_world_m": [
+        -0.2392634,
+        -0.0285031,
+        0.8763583
+      ],
+      "position_gltf_world_m": [
+        -0.2392634,
+        0.8763583,
+        0.0285031
+      ],
+      "surface_object": "Anterior region of forearm.r",
+      "method": "flexor_carpi_ulnaris_radial_edge_common_plane",
+      "reference": {
+        "from_wrist_cun": 1,
+        "wrist_origin_blender_m": [
+          -0.2646023,
+          -0.0141619,
+          0.856218
+        ],
+        "elbow_origin_blender_m": [
+          -0.2204982,
+          0.0049678,
+          1.1267594
+        ],
+        "section_center_blender_m": [
+          -0.260927,
+          -0.0125678,
+          0.8787631
+        ],
+        "axis_to_elbow": [
+          0.1605072,
+          0.0696184,
+          0.9845763
+        ],
+        "fcu_model_object": "Humeral head of flexor carpi ulnaris.r",
+        "fcu_radial_edge_blender_m": [
+          -0.2416661,
+          -0.017499,
+          0.8759719
+        ],
+        "proxy_radial_offset_m": 0.001
+      },
+      "note_ja": "尺側手根屈筋の遠位メッシュの橈側縁を体表へ投影。尺骨頭や豆状骨による高さの照合は未検証。",
+      "status": "candidate_unvalidated",
+      "origin": "computed_follow_up",
+      "source_page": 158,
+      "source_line": 2358,
+      "evidence_level": "model_surface_candidate",
+      "batch_date_local": "2026-12-27"
+    },
+    {
+      "point_code": "HT4",
+      "name_ja": "霊道",
+      "side": "right",
+      "position_blender_world_m": [
+        -0.2373626,
+        -0.0267744,
+        0.8875546
+      ],
+      "position_gltf_world_m": [
+        -0.2373626,
+        0.8875546,
+        0.0267744
+      ],
+      "surface_object": "Anterior region of forearm.r",
+      "method": "flexor_carpi_ulnaris_radial_edge_common_plane",
+      "reference": {
+        "from_wrist_cun": 1.5,
+        "wrist_origin_blender_m": [
+          -0.2646023,
+          -0.0141619,
+          0.856218
+        ],
+        "elbow_origin_blender_m": [
+          -0.2204982,
+          0.0049678,
+          1.1267594
+        ],
+        "section_center_blender_m": [
+          -0.2590893,
+          -0.0117707,
+          0.8900356
+        ],
+        "axis_to_elbow": [
+          0.1605072,
+          0.0696184,
+          0.9845763
+        ],
+        "fcu_model_object": "Humeral head of flexor carpi ulnaris.r",
+        "fcu_radial_edge_blender_m": [
+          -0.2399805,
+          -0.0150718,
+          0.8871539
+        ],
+        "proxy_radial_offset_m": 0.001
+      },
+      "note_ja": "尺側手根屈筋の遠位メッシュの橈側縁を体表へ投影。尺骨頭や豆状骨による高さの照合は未検証。",
+      "status": "candidate_unvalidated",
+      "origin": "computed_follow_up",
+      "source_page": 156,
+      "source_line": 2347,
+      "evidence_level": "model_surface_candidate",
+      "batch_date_local": "2026-12-27"
+    },
+    {
+      "point_code": "HT7",
+      "name_ja": "神門",
+      "side": "right",
+      "position_blender_world_m": [
+        -0.2450682,
+        -0.0369431,
+        0.8546444
+      ],
+      "position_gltf_world_m": [
+        -0.2450682,
+        0.8546444,
+        0.0369431
+      ],
+      "surface_object": "Anterior region of wrist.r",
+      "method": "flexor_carpi_ulnaris_radial_edge_common_plane",
+      "reference": {
+        "from_wrist_cun": 0,
+        "wrist_origin_blender_m": [
+          -0.2646023,
+          -0.0141619,
+          0.856218
+        ],
+        "elbow_origin_blender_m": [
+          -0.2204982,
+          0.0049678,
+          1.1267594
+        ],
+        "section_center_blender_m": [
+          -0.2646023,
+          -0.0141619,
+          0.856218
+        ],
+        "axis_to_elbow": [
+          0.1605072,
+          0.0696184,
+          0.9845763
+        ],
+        "fcu_model_object": "Humeral head of flexor carpi ulnaris.r",
+        "fcu_radial_edge_blender_m": [
+          -0.2454749,
+          -0.0324187,
+          0.8543907
+        ],
+        "proxy_radial_offset_m": 0.001
+      },
+      "note_ja": "尺側手根屈筋の遠位メッシュの橈側縁を体表へ投影。尺骨頭や豆状骨による高さの照合は未検証。",
+      "status": "candidate_unvalidated",
+      "origin": "computed_follow_up",
+      "source_page": 158,
+      "source_line": 2370,
+      "evidence_level": "model_surface_candidate",
+      "batch_date_local": "2026-12-27"
+    },
+    {
+      "point_code": "SI8",
+      "name_ja": "小海",
+      "side": "right",
+      "position_blender_world_m": [
+        -0.1906735,
+        0.0683113,
+        1.1044519
+      ],
+      "position_gltf_world_m": [
+        -0.1906735,
+        1.1044519,
+        -0.0683113
+      ],
+      "surface_object": "Posterior region of elbow.r",
+      "method": "olecranon_medial_epicondyle_interval_skin",
+      "reference": {
+        "olecranon_blender_m": [
+          -0.2146842,
+          0.0553095,
+          1.1051651
+        ],
+        "medial_epicondyle_blender_m": [
+          -0.1840408,
+          0.0361188,
+          1.1097673
+        ]
+      },
+      "note_ja": "肘頭と上腕骨内側上顆の間を後内側体表に投影。尺骨神経溝の触診条件は未検証。",
+      "status": "candidate_unvalidated",
+      "origin": "computed_follow_up",
+      "source_page": 170,
+      "source_line": 2496,
+      "evidence_level": "model_surface_candidate",
+      "batch_date_local": "2026-12-27"
+    },
+    {
+      "point_code": "SP6",
+      "name_ja": "三陰交",
+      "side": "left",
+      "position_blender_world_m": [
+        0.0538944,
+        0.0397851,
+        0.1573178
+      ],
+      "position_gltf_world_m": [
+        0.0538944,
+        0.1573178,
+        -0.0397851
+      ],
+      "surface_object": "Anterior region of leg.l",
+      "method": "medial_leg_shared_plane_anatomical_surface_projection",
+      "reference": {
+        "medial_malleolus_apex_blender_m": [
+          0.0457976,
+          0.0377739,
+          0.0848693
+        ],
+        "upper_reference_blender_m": [
+          0.0465396,
+          0.0324475,
+          0.3988129
+        ],
+        "reference_span_cun": 13,
+        "from_medial_malleolus_cun": 3,
+        "shared_z_m": 0.1573178,
+        "tibial_medial_border_blender_m": [
+          0.0658017,
+          0.0347602,
+          0.1573178
+        ],
+        "tibialis_posterior_blender_m": [
+          0.0726763,
+          0.0448101,
+          0.1573178
+        ]
+      },
+      "note_ja": "内果尖から脛骨内側顆下縁候補までの13寸区間を使用し、脛骨内側縁と後脛骨筋の間を内側体表へ投影。内側顆下縁はモデル形状からの近似。",
+      "status": "candidate_unvalidated",
+      "origin": "computed_follow_up",
+      "source_page": 140,
+      "source_line": 2181,
+      "evidence_level": "model_surface_candidate",
+      "batch_date_local": "2026-12-27"
+    },
+    {
+      "point_code": "SP7",
+      "name_ja": "漏谷",
+      "side": "left",
+      "position_blender_world_m": [
+        0.0468662,
+        0.0329407,
+        0.2297664
+      ],
+      "position_gltf_world_m": [
+        0.0468662,
+        0.2297664,
+        -0.0329407
+      ],
+      "surface_object": "Anterior region of leg.l",
+      "method": "medial_leg_shared_plane_anatomical_surface_projection",
+      "reference": {
+        "medial_malleolus_apex_blender_m": [
+          0.0457976,
+          0.0377739,
+          0.0848693
+        ],
+        "upper_reference_blender_m": [
+          0.0465396,
+          0.0324475,
+          0.3988129
+        ],
+        "reference_span_cun": 13,
+        "from_medial_malleolus_cun": 6,
+        "shared_z_m": 0.2297664,
+        "tibial_medial_border_blender_m": [
+          0.0679218,
+          0.030723,
+          0.2297664
+        ],
+        "tibialis_posterior_blender_m": [
+          0.0824471,
+          0.0351583,
+          0.2297664
+        ]
+      },
+      "note_ja": "内果尖から脛骨内側顆下縁候補までの13寸区間を使用し、脛骨内側縁と後脛骨筋の間を内側体表へ投影。内側顆下縁はモデル形状からの近似。",
+      "status": "candidate_unvalidated",
+      "origin": "computed_follow_up",
+      "source_page": 142,
+      "source_line": 2192,
+      "evidence_level": "model_surface_candidate",
+      "batch_date_local": "2026-12-27"
+    },
+    {
+      "point_code": "LR5",
+      "name_ja": "蠡溝",
+      "side": "left",
+      "position_blender_world_m": [
+        0.069276,
+        0.0193847,
+        0.1978481
+      ],
+      "position_gltf_world_m": [
+        0.069276,
+        0.1978481,
+        -0.0193847
+      ],
+      "surface_object": "Anterior region of leg.l",
+      "method": "medial_leg_shared_plane_anatomical_surface_projection",
+      "reference": {
+        "medial_malleolus_apex_blender_m": [
+          0.0457976,
+          0.0377739,
+          0.0848693
+        ],
+        "upper_reference_blender_m": [
+          0.0870995,
+          -0.0055531,
+          0.4238058
+        ],
+        "reference_span_cun": 15,
+        "from_medial_malleolus_cun": 5,
+        "shared_z_m": 0.1978481,
+        "tibial_medial_border_blender_m": [
+          0.0672997,
+          0.0333452,
+          0.1978481
+        ],
+        "tibial_anterior_margin_blender_m": [
+          0.0815286,
+          0.0131314,
+          0.1978481
+        ]
+      },
+      "note_ja": "内果尖と膝蓋骨尖の15寸区間を使用し、脛骨前縁と内側縁の中間付近を前内側体表へ投影。",
+      "status": "candidate_unvalidated",
+      "origin": "computed_follow_up",
+      "source_page": 312,
+      "source_line": 4204,
+      "evidence_level": "model_surface_candidate",
+      "batch_date_local": "2026-12-27"
+    },
+    {
+      "point_code": "LR6",
+      "name_ja": "中都",
+      "side": "left",
+      "position_blender_world_m": [
+        0.0698285,
+        0.0139198,
+        0.2430397
+      ],
+      "position_gltf_world_m": [
+        0.0698285,
+        0.2430397,
+        -0.0139198
+      ],
+      "surface_object": "Anterior region of leg.l",
+      "method": "medial_leg_shared_plane_anatomical_surface_projection",
+      "reference": {
+        "medial_malleolus_apex_blender_m": [
+          0.0457976,
+          0.0377739,
+          0.0848693
+        ],
+        "upper_reference_blender_m": [
+          0.0870995,
+          -0.0055531,
+          0.4238058
+        ],
+        "reference_span_cun": 15,
+        "from_medial_malleolus_cun": 7,
+        "shared_z_m": 0.2430397,
+        "tibial_medial_border_blender_m": [
+          0.0681817,
+          0.0292636,
+          0.2430397
+        ],
+        "tibial_anterior_margin_blender_m": [
+          0.0834987,
+          0.0075934,
+          0.2430397
+        ]
+      },
+      "note_ja": "内果尖と膝蓋骨尖の15寸区間を使用し、脛骨前縁と内側縁の中間付近を前内側体表へ投影。",
+      "status": "candidate_unvalidated",
+      "origin": "computed_follow_up",
+      "source_page": 312,
+      "source_line": 4211,
+      "evidence_level": "model_surface_candidate",
+      "batch_date_local": "2026-12-27"
+    },
+    {
+      "point_code": "KI7",
+      "name_ja": "復溜",
+      "side": "left",
+      "position_blender_world_m": [
+        0.0523539,
+        0.0641986,
+        0.1300608
+      ],
+      "position_gltf_world_m": [
+        0.0523539,
+        0.1300608,
+        -0.0641986
+      ],
+      "surface_object": "Posterior region of leg.l",
+      "method": "medial_leg_shared_plane_anatomical_surface_projection",
+      "reference": {
+        "medial_malleolus_apex_blender_m": [
+          0.0457976,
+          0.0377739,
+          0.0848693
+        ],
+        "upper_reference_blender_m": [
+          0.0870995,
+          -0.0055531,
+          0.4238058
+        ],
+        "reference_span_cun": 15,
+        "from_medial_malleolus_cun": 2,
+        "shared_z_m": 0.1300608,
+        "calcaneal_tendon_blender_m": [
+          0.0681299,
+          0.0686129,
+          0.1300608
+        ],
+        "flexor_digitorum_longus_blender_m": [
+          0.066629,
+          0.0597844,
+          0.1300608
+        ],
+        "tibial_medial_border_blender_m": [
+          0.0623133,
+          0.0324684,
+          0.1300608
+        ]
+      },
+      "note_ja": "内果尖の上方2寸を共有。復溜はアキレス腱・長指屈筋間、交信は復溜の前方5分と脛骨内側縁を照合。",
+      "status": "candidate_unvalidated",
+      "origin": "computed_follow_up",
+      "source_page": 234,
+      "source_line": 3289,
+      "evidence_level": "model_surface_candidate",
+      "batch_date_local": "2026-12-27"
+    },
+    {
+      "point_code": "KI8",
+      "name_ja": "交信",
+      "side": "left",
+      "position_blender_world_m": [
+        0.0515333,
+        0.0529007,
+        0.1300608
+      ],
+      "position_gltf_world_m": [
+        0.0515333,
+        0.1300608,
+        -0.0529007
+      ],
+      "surface_object": "Posterior region of leg.l",
+      "method": "medial_leg_shared_plane_anatomical_surface_projection",
+      "reference": {
+        "medial_malleolus_apex_blender_m": [
+          0.0457976,
+          0.0377739,
+          0.0848693
+        ],
+        "upper_reference_blender_m": [
+          0.0870995,
+          -0.0055531,
+          0.4238058
+        ],
+        "reference_span_cun": 15,
+        "from_medial_malleolus_cun": 2,
+        "shared_z_m": 0.1300608,
+        "calcaneal_tendon_blender_m": [
+          0.0681299,
+          0.0686129,
+          0.1300608
+        ],
+        "flexor_digitorum_longus_blender_m": [
+          0.066629,
+          0.0597844,
+          0.1300608
+        ],
+        "tibial_medial_border_blender_m": [
+          0.0623133,
+          0.0324684,
+          0.1300608
+        ]
+      },
+      "note_ja": "内果尖の上方2寸を共有。復溜はアキレス腱・長指屈筋間、交信は復溜の前方5分と脛骨内側縁を照合。",
+      "status": "candidate_unvalidated",
+      "origin": "computed_follow_up",
+      "source_page": 234,
+      "source_line": 3297,
+      "evidence_level": "model_surface_candidate",
+      "batch_date_local": "2026-12-27"
+    },
+    {
+      "point_code": "BL40",
+      "name_ja": "委中",
+      "side": "left",
+      "position_blender_world_m": [
+        0.0729869,
+        0.0742857,
+        0.4841606
+      ],
+      "position_gltf_world_m": [
+        0.0729869,
+        0.4841606,
+        -0.0742857
+      ],
+      "surface_object": "Popliteal fossa.l",
+      "method": "popliteal_region_level_artery_posterior_projection",
+      "reference": {
+        "popliteal_region_center_blender_m": [
+          0.0845746,
+          0.0707872,
+          0.4841606
+        ],
+        "popliteal_artery_blender_m": [
+          0.0729869,
+          0.0479999,
+          0.4841606
+        ]
+      },
+      "note_ja": "膝窩の領域中心高で、膝窩動脈を優先して後側体表へ投影。膝を屈曲したときの横紋は未検証。",
+      "status": "candidate_unvalidated",
+      "origin": "computed_follow_up",
+      "source_page": 208,
+      "source_line": 2980,
+      "evidence_level": "model_surface_candidate",
+      "batch_date_local": "2026-12-27"
+    },
+    {
+      "point_code": "SP6",
+      "name_ja": "三陰交",
+      "side": "right",
+      "position_blender_world_m": [
+        -0.0538944,
+        0.0397852,
+        0.1573178
+      ],
+      "position_gltf_world_m": [
+        -0.0538944,
+        0.1573178,
+        -0.0397852
+      ],
+      "surface_object": "Anterior region of leg.r",
+      "method": "medial_leg_shared_plane_anatomical_surface_projection",
+      "reference": {
+        "medial_malleolus_apex_blender_m": [
+          -0.0457976,
+          0.0377739,
+          0.0848693
+        ],
+        "upper_reference_blender_m": [
+          -0.0465396,
+          0.0324475,
+          0.3988129
+        ],
+        "reference_span_cun": 13,
+        "from_medial_malleolus_cun": 3,
+        "shared_z_m": 0.1573178,
+        "tibial_medial_border_blender_m": [
+          -0.0658017,
+          0.0347602,
+          0.1573178
+        ],
+        "tibialis_posterior_blender_m": [
+          -0.0726763,
+          0.0448101,
+          0.1573178
+        ]
+      },
+      "note_ja": "内果尖から脛骨内側顆下縁候補までの13寸区間を使用し、脛骨内側縁と後脛骨筋の間を内側体表へ投影。内側顆下縁はモデル形状からの近似。",
+      "status": "candidate_unvalidated",
+      "origin": "computed_follow_up",
+      "source_page": 140,
+      "source_line": 2181,
+      "evidence_level": "model_surface_candidate",
+      "batch_date_local": "2026-12-27"
+    },
+    {
+      "point_code": "SP7",
+      "name_ja": "漏谷",
+      "side": "right",
+      "position_blender_world_m": [
+        -0.0468662,
+        0.0329407,
+        0.2297664
+      ],
+      "position_gltf_world_m": [
+        -0.0468662,
+        0.2297664,
+        -0.0329407
+      ],
+      "surface_object": "Anterior region of leg.r",
+      "method": "medial_leg_shared_plane_anatomical_surface_projection",
+      "reference": {
+        "medial_malleolus_apex_blender_m": [
+          -0.0457976,
+          0.0377739,
+          0.0848693
+        ],
+        "upper_reference_blender_m": [
+          -0.0465396,
+          0.0324475,
+          0.3988129
+        ],
+        "reference_span_cun": 13,
+        "from_medial_malleolus_cun": 6,
+        "shared_z_m": 0.2297664,
+        "tibial_medial_border_blender_m": [
+          -0.0679218,
+          0.030723,
+          0.2297664
+        ],
+        "tibialis_posterior_blender_m": [
+          -0.0824471,
+          0.0351583,
+          0.2297664
+        ]
+      },
+      "note_ja": "内果尖から脛骨内側顆下縁候補までの13寸区間を使用し、脛骨内側縁と後脛骨筋の間を内側体表へ投影。内側顆下縁はモデル形状からの近似。",
+      "status": "candidate_unvalidated",
+      "origin": "computed_follow_up",
+      "source_page": 142,
+      "source_line": 2192,
+      "evidence_level": "model_surface_candidate",
+      "batch_date_local": "2026-12-27"
+    },
+    {
+      "point_code": "LR5",
+      "name_ja": "蠡溝",
+      "side": "right",
+      "position_blender_world_m": [
+        -0.069276,
+        0.0193847,
+        0.1978481
+      ],
+      "position_gltf_world_m": [
+        -0.069276,
+        0.1978481,
+        -0.0193847
+      ],
+      "surface_object": "Anterior region of leg.r",
+      "method": "medial_leg_shared_plane_anatomical_surface_projection",
+      "reference": {
+        "medial_malleolus_apex_blender_m": [
+          -0.0457976,
+          0.0377739,
+          0.0848693
+        ],
+        "upper_reference_blender_m": [
+          -0.0870995,
+          -0.0055531,
+          0.4238058
+        ],
+        "reference_span_cun": 15,
+        "from_medial_malleolus_cun": 5,
+        "shared_z_m": 0.1978481,
+        "tibial_medial_border_blender_m": [
+          -0.0672997,
+          0.0333452,
+          0.1978481
+        ],
+        "tibial_anterior_margin_blender_m": [
+          -0.0815286,
+          0.0131314,
+          0.1978481
+        ]
+      },
+      "note_ja": "内果尖と膝蓋骨尖の15寸区間を使用し、脛骨前縁と内側縁の中間付近を前内側体表へ投影。",
+      "status": "candidate_unvalidated",
+      "origin": "computed_follow_up",
+      "source_page": 312,
+      "source_line": 4204,
+      "evidence_level": "model_surface_candidate",
+      "batch_date_local": "2026-12-27"
+    },
+    {
+      "point_code": "LR6",
+      "name_ja": "中都",
+      "side": "right",
+      "position_blender_world_m": [
+        -0.0698285,
+        0.0139198,
+        0.2430397
+      ],
+      "position_gltf_world_m": [
+        -0.0698285,
+        0.2430397,
+        -0.0139198
+      ],
+      "surface_object": "Anterior region of leg.r",
+      "method": "medial_leg_shared_plane_anatomical_surface_projection",
+      "reference": {
+        "medial_malleolus_apex_blender_m": [
+          -0.0457976,
+          0.0377739,
+          0.0848693
+        ],
+        "upper_reference_blender_m": [
+          -0.0870995,
+          -0.0055531,
+          0.4238058
+        ],
+        "reference_span_cun": 15,
+        "from_medial_malleolus_cun": 7,
+        "shared_z_m": 0.2430397,
+        "tibial_medial_border_blender_m": [
+          -0.0681817,
+          0.0292636,
+          0.2430397
+        ],
+        "tibial_anterior_margin_blender_m": [
+          -0.0834987,
+          0.0075934,
+          0.2430397
+        ]
+      },
+      "note_ja": "内果尖と膝蓋骨尖の15寸区間を使用し、脛骨前縁と内側縁の中間付近を前内側体表へ投影。",
+      "status": "candidate_unvalidated",
+      "origin": "computed_follow_up",
+      "source_page": 312,
+      "source_line": 4211,
+      "evidence_level": "model_surface_candidate",
+      "batch_date_local": "2026-12-27"
+    },
+    {
+      "point_code": "KI7",
+      "name_ja": "復溜",
+      "side": "right",
+      "position_blender_world_m": [
+        -0.0523539,
+        0.0641986,
+        0.1300608
+      ],
+      "position_gltf_world_m": [
+        -0.0523539,
+        0.1300608,
+        -0.0641986
+      ],
+      "surface_object": "Posterior region of leg.r",
+      "method": "medial_leg_shared_plane_anatomical_surface_projection",
+      "reference": {
+        "medial_malleolus_apex_blender_m": [
+          -0.0457976,
+          0.0377739,
+          0.0848693
+        ],
+        "upper_reference_blender_m": [
+          -0.0870995,
+          -0.0055531,
+          0.4238058
+        ],
+        "reference_span_cun": 15,
+        "from_medial_malleolus_cun": 2,
+        "shared_z_m": 0.1300608,
+        "calcaneal_tendon_blender_m": [
+          -0.0681299,
+          0.0686129,
+          0.1300608
+        ],
+        "flexor_digitorum_longus_blender_m": [
+          -0.0666289,
+          0.0597844,
+          0.1300608
+        ],
+        "tibial_medial_border_blender_m": [
+          -0.0623133,
+          0.0324684,
+          0.1300608
+        ]
+      },
+      "note_ja": "内果尖の上方2寸を共有。復溜はアキレス腱・長指屈筋間、交信は復溜の前方5分と脛骨内側縁を照合。",
+      "status": "candidate_unvalidated",
+      "origin": "computed_follow_up",
+      "source_page": 234,
+      "source_line": 3289,
+      "evidence_level": "model_surface_candidate",
+      "batch_date_local": "2026-12-27"
+    },
+    {
+      "point_code": "KI8",
+      "name_ja": "交信",
+      "side": "right",
+      "position_blender_world_m": [
+        -0.0515333,
+        0.0529007,
+        0.1300608
+      ],
+      "position_gltf_world_m": [
+        -0.0515333,
+        0.1300608,
+        -0.0529007
+      ],
+      "surface_object": "Posterior region of leg.r",
+      "method": "medial_leg_shared_plane_anatomical_surface_projection",
+      "reference": {
+        "medial_malleolus_apex_blender_m": [
+          -0.0457976,
+          0.0377739,
+          0.0848693
+        ],
+        "upper_reference_blender_m": [
+          -0.0870995,
+          -0.0055531,
+          0.4238058
+        ],
+        "reference_span_cun": 15,
+        "from_medial_malleolus_cun": 2,
+        "shared_z_m": 0.1300608,
+        "calcaneal_tendon_blender_m": [
+          -0.0681299,
+          0.0686129,
+          0.1300608
+        ],
+        "flexor_digitorum_longus_blender_m": [
+          -0.0666289,
+          0.0597844,
+          0.1300608
+        ],
+        "tibial_medial_border_blender_m": [
+          -0.0623133,
+          0.0324684,
+          0.1300608
+        ]
+      },
+      "note_ja": "内果尖の上方2寸を共有。復溜はアキレス腱・長指屈筋間、交信は復溜の前方5分と脛骨内側縁を照合。",
+      "status": "candidate_unvalidated",
+      "origin": "computed_follow_up",
+      "source_page": 234,
+      "source_line": 3297,
+      "evidence_level": "model_surface_candidate",
+      "batch_date_local": "2026-12-27"
+    },
+    {
+      "point_code": "BL40",
+      "name_ja": "委中",
+      "side": "right",
+      "position_blender_world_m": [
+        -0.0729869,
+        0.0742857,
+        0.4841606
+      ],
+      "position_gltf_world_m": [
+        -0.0729869,
+        0.4841606,
+        -0.0742857
+      ],
+      "surface_object": "Popliteal fossa.r",
+      "method": "popliteal_region_level_artery_posterior_projection",
+      "reference": {
+        "popliteal_region_center_blender_m": [
+          -0.0845746,
+          0.0707872,
+          0.4841606
+        ],
+        "popliteal_artery_blender_m": [
+          -0.0729869,
+          0.0479999,
+          0.4841606
+        ]
+      },
+      "note_ja": "膝窩の領域中心高で、膝窩動脈を優先して後側体表へ投影。膝を屈曲したときの横紋は未検証。",
+      "status": "candidate_unvalidated",
+      "origin": "computed_follow_up",
+      "source_page": 208,
+      "source_line": 2980,
+      "evidence_level": "model_surface_candidate",
+      "batch_date_local": "2026-12-27"
     }
   ],
   "deferred": [
@@ -6053,136 +8437,9 @@
       "reason_ja": "共有高さ、または正中からの横位置に未取得の指標がある。"
     },
     {
-      "point_code": "BL12",
-      "side": "bilateral",
-      "reason_ja": "共有高さ、または正中からの横位置に未取得の指標がある。"
-    },
-    {
-      "point_code": "BL41",
-      "side": "bilateral",
-      "reason_ja": "共有高さ、または正中からの横位置に未取得の指標がある。"
-    },
-    {
-      "point_code": "BL14",
-      "side": "bilateral",
-      "reason_ja": "共有高さ、または正中からの横位置に未取得の指標がある。"
-    },
-    {
-      "point_code": "BL43",
-      "side": "bilateral",
-      "reason_ja": "共有高さ、または正中からの横位置に未取得の指標がある。"
-    },
-    {
-      "point_code": "BL21",
-      "side": "bilateral",
-      "reason_ja": "共有高さ、または正中からの横位置に未取得の指標がある。"
-    },
-    {
-      "point_code": "BL50",
-      "side": "bilateral",
-      "reason_ja": "共有高さ、または正中からの横位置に未取得の指標がある。"
-    },
-    {
-      "point_code": "BL24",
-      "side": "bilateral",
-      "reason_ja": "共有高さ、または正中からの横位置に未取得の指標がある。"
-    },
-    {
       "point_code": "BL26",
       "side": "bilateral",
       "reason_ja": "共有高さ、または正中からの横位置に未取得の指標がある。"
-    },
-    {
-      "point_code": "TE7",
-      "side": "left",
-      "reason_ja": "指定断面で2つの伸筋を照合できなかった。",
-      "reference": {
-        "from_wrist_cun": 3,
-        "wrist_origin_blender_m": [
-          0.2645805,
-          -0.0141601,
-          0.8562149
-        ],
-        "elbow_origin_blender_m": [
-          0.2204982,
-          0.0049678,
-          1.1267594
-        ],
-        "axis_to_elbow": [
-          -0.1604281,
-          0.0696118,
-          0.9845898
-        ],
-        "section_center_blender_m": [
-          0.2535599,
-          -0.0093781,
-          0.923851
-        ],
-        "structure_transverse_extents_m": {
-          "Ulna": [
-            -0.022382882132660598,
-            -0.011861212929943576
-          ],
-          "Radius": [
-            0.0025024838105309755,
-            0.018472888390533626
-          ],
-          "Extensor digitorum": [
-            -0.00302418353385292,
-            0.01163279548745777
-          ],
-          "Extensor digiti minimi": [
-            -0.011578986304812133,
-            -0.003682194888824597
-          ]
-        }
-      }
-    },
-    {
-      "point_code": "TE7",
-      "side": "right",
-      "reason_ja": "指定断面で2つの伸筋を照合できなかった。",
-      "reference": {
-        "from_wrist_cun": 3,
-        "wrist_origin_blender_m": [
-          -0.2646023,
-          -0.0141619,
-          0.856218
-        ],
-        "elbow_origin_blender_m": [
-          -0.2204982,
-          0.0049678,
-          1.1267594
-        ],
-        "axis_to_elbow": [
-          0.1605074,
-          0.0696183,
-          0.9845763
-        ],
-        "section_center_blender_m": [
-          -0.2535763,
-          -0.0093795,
-          0.9238533
-        ],
-        "structure_transverse_extents_m": {
-          "Ulna": [
-            -0.022399683366529644,
-            -0.011877942743012682
-          ],
-          "Radius": [
-            0.0024857884636730887,
-            0.01845618971856311
-          ],
-          "Extensor digitorum": [
-            -0.0030409939936362207,
-            0.011616168414548156
-          ],
-          "Extensor digiti minimi": [
-            -0.011595978285185993,
-            -0.0036990139924455434
-          ]
-        }
-      }
     },
     {
       "point_code": "BL58",
@@ -6221,13 +8478,43 @@
         "from_lateral_malleolus_cun": 7,
         "reference_span_cun": 16
       }
+    },
+    {
+      "point_code": "LI5",
+      "side": "left",
+      "reason_ja": "母指の腱間に対応する橈背側の体表を所定の断面で特定できなかった。"
+    },
+    {
+      "point_code": "SI5",
+      "side": "left",
+      "reason_ja": "指定した体表メッシュに投影できなかった。"
+    },
+    {
+      "point_code": "LI5",
+      "side": "right",
+      "reason_ja": "母指の腱間に対応する橈背側の体表を所定の断面で特定できなかった。"
+    },
+    {
+      "point_code": "SI5",
+      "side": "right",
+      "reason_ja": "指定した体表メッシュに投影できなかった。"
+    },
+    {
+      "point_code": "ST30",
+      "side": "left",
+      "reason_ja": "指定した体表メッシュに投影できなかった。"
+    },
+    {
+      "point_code": "ST30",
+      "side": "right",
+      "reason_ja": "指定した体表メッシュに投影できなかった。"
     }
   ],
   "counts": {
-    "all_candidate_locations": 149,
-    "all_point_codes": 88,
-    "new_candidate_locations": 136,
-    "new_point_codes": 75,
+    "all_candidate_locations": 195,
+    "all_point_codes": 111,
+    "new_candidate_locations": 46,
+    "new_point_codes": 23,
     "by_method": {
       "abdominal_midline_fixed_z_anterior_ray": 14,
       "abdominal_mammillary_scale_fixed_z_anterior_ray": 40,
@@ -6240,11 +8527,19 @@
       "forearm_interosseous_shared_section": 8,
       "cubital_fossa_biceps_lateral_edge_surface_ray": 2,
       "lu5_lu9_segment_interpolation_shared_section": 2,
-      "lateral_leg_malleolar_shared_height_surface_ray": 12
+      "lateral_leg_malleolar_shared_height_surface_ray": 12,
+      "adjacent_spinous_tips_shared_z_back_surface_ray": 14,
+      "cubital_section_lu5_lateral_epicondyle_midpoint": 2,
+      "shared_forearm_section_tendon_gap": 4,
+      "distal_radius_radial_artery_interval_surface": 2,
+      "flexor_carpi_ulnaris_radial_edge_common_plane": 8,
+      "olecranon_medial_epicondyle_interval_skin": 2,
+      "medial_leg_shared_plane_anatomical_surface_projection": 12,
+      "popliteal_region_level_artery_posterior_projection": 2
     }
   },
   "schema_version": "0.1",
-  "date_local": "2026-12-26",
+  "date_local": "2026-12-27",
   "model": {
     "name": "Z-Anatomy Startup.blend",
     "sha256": "9f08a17ea0115fed80b2a73ecdf0a1bc2ab2f6956f37c593ce23d513ea35afcd",
@@ -6267,5 +8562,35 @@
     "artifact_license": "CC BY-SA 4.0, subject to applicable upstream rights"
   },
   "scope_ja": "教育用の体表座標候補。教科書・モデル上の条件を照合して算出した点、既存候補、試算したが条件不足で保留した点を記録。対象外の経穴は別途作業。",
-  "warning_ja": "解剖学的・臨床的には未検証。実際の刺鍼位置・角度・深度の決定に使用しない。"
+  "warning_ja": "解剖学的・臨床的には未検証。実際の刺鍼位置・角度・深度の決定に使用しない。",
+  "latest_batch": {
+    "date_local": "2026-12-27",
+    "point_codes": [
+      "BL12",
+      "BL14",
+      "BL21",
+      "BL24",
+      "BL40",
+      "BL41",
+      "BL43",
+      "BL50",
+      "HT4",
+      "HT5",
+      "HT6",
+      "HT7",
+      "KI7",
+      "KI8",
+      "LI11",
+      "LR5",
+      "LR6",
+      "LU7",
+      "LU8",
+      "SI8",
+      "SP6",
+      "SP7",
+      "TE7"
+    ],
+    "count_locations": 46,
+    "count_point_codes": 23
+  }
 }
