@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>前腕の経穴｜安全な鍼治療 3D</title>
+<style>
+:root { color-scheme:dark; --background:#0a0c10; --panel:#141820; --line:#56667b; --muted:#d0d8e5; --amber:#ffd35b; --cyan:#80e6ff; }
+* { box-sizing:border-box; }
+body { margin:0; background:var(--background); color:#fff; font:600 19px/1.55 system-ui,sans-serif; }
+header, main, footer { max-width:1440px; margin:auto; padding:16px clamp(12px,3vw,30px); }
+header { display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:12px; border-bottom:1px solid var(--line); }
+h1 { font-size:clamp(25px,4vw,36px); margin:0; }
+h2 { font-size:23px; margin:0 0 8px; }
+h3 { font-size:20px; margin:0 0 6px; }
+a { color:#a3ddff; }
+p { margin:0 0 10px; }
+small, .muted { color:var(--muted); font-size:16px; font-weight:500; }
+.status { color:var(--amber); }
+main { display:grid; grid-template-columns:minmax(0,1.42fr) minmax(320px,1fr); gap:16px; align-items:start; }
+.panel { min-width:0; border:1px solid var(--line); border-radius:14px; background:var(--panel); padding:14px; }
+.controls { display:flex; flex-wrap:wrap; gap:8px; margin:0 0 10px; }
+button { min-height:46px; background:#252d39; color:white; border:1px solid #8090a6; border-radius:8px; padding:6px 11px; font:inherit; cursor:pointer; }
+button[aria-pressed="true"] { color:#16100a; background:var(--amber); border-color:var(--amber); }
+:focus-visible { outline:3px solid var(--cyan); outline-offset:3px; }
+.viewport { position:relative; height:clamp(380px,61vh,670px); border-radius:10px; border:1px solid var(--line); overflow:hidden; background:radial-gradient(ellipse,#233247,#10161f 66%,#0b0f15); }
+canvas { display:block; width:100%; height:100%; touch-action:none; }
+.viewport-label { position:absolute; top:10px; left:10px; font-size:16px; padding:3px 9px; border-radius:6px; background:#10161ded; pointer-events:none; }
+.legend { display:flex; flex-wrap:wrap; gap:8px 16px; margin:8px 0 12px; color:var(--muted); font-size:16px; }
+.legend span { white-space:nowrap; }
+.swatch { display:inline-block; width:12px; height:12px; margin-right:5px; border-radius:50%; }
+.marker-front { background:#ff7680; }
+.marker-back { background:#7addff; }
+.marker-section { background:var(--amber); }
+.detail { border:1px solid var(--line); padding:12px; border-radius:10px; background:#0b0f16; margin-bottom:12px; }
+.detail h3 { color:var(--amber); }
+details summary { cursor:pointer; }
+.choices { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:7px; }
+.choices button { text-align:left; overflow-wrap:anywhere; line-height:1.3; }
+.choices span { display:block; font-size:14px; }
+.section-points { list-style:none; padding:0; margin:0; display:flex; flex-wrap:wrap; gap:7px; }
+.section-points button { font-size:16px; }
+.section-points:not(:empty) { margin-bottom:10px; }
+.sr-only { position:absolute; width:1px; height:1px; overflow:hidden; clip-path:inset(50%); white-space:nowrap; }
+@media (max-width:820px){ main { grid-template-columns:1fr; } .viewport { height:50vh; min-height:350px; } }
+</style>
+<script defer src="model.js"></script>
+<script defer src="viewer.js"></script>
+</head>
+<body>
+<header>
+  <div><h1>前腕の経穴</h1><p class="status">教育用・未検証の位置候補</p></div>
+  <a href="../">督脈ビューアへ</a>
+</header>
+<main>
+<section class="panel" aria-labelledby="model-title">
+  <h2 id="model-title">3Dモデル</h2>
+  <div class="controls" aria-label="左右" role="group">
+    <button type="button" data-arm="left" aria-pressed="true">左前腕</button>
+    <button type="button" data-arm="right" aria-pressed="false">右前腕</button>
+  </div>
+  <div class="controls" aria-label="モデル表示" role="group">
+    <button type="button" data-layer="surface" aria-pressed="true">体表</button>
+    <button type="button" data-layer="bone" aria-pressed="false">骨格</button>
+    <button type="button" data-layer="soft" aria-pressed="false">骨格と筋・腱</button>
+    <button type="button" id="artery" aria-pressed="false">橈骨動脈</button>
+  </div>
+  <div class="viewport">
+    <canvas id="model" tabindex="0" aria-label="前腕の3Dモデル。左右の矢印キーで回転、上下で傾き、プラスとマイナスで拡大縮小。経穴一覧で各位置を選べます。"></canvas>
+    <span class="viewport-label" id="view-caption" aria-hidden="true"></span>
+  </div>
+  <div class="legend" aria-label="凡例">
+    <span><i class="swatch marker-front" aria-hidden="true"></i>掌側・橈側の候補</span>
+    <span><i class="swatch marker-back" aria-hidden="true"></i>背側の候補</span>
+    <span><i class="swatch marker-section" aria-hidden="true"></i>選択中の断面</span>
+  </div>
+  <div class="controls" aria-label="視点操作" role="group">
+    <button type="button" data-view="front" aria-pressed="true">掌側</button>
+    <button type="button" data-view="back" aria-pressed="false">背側</button>
+    <button type="button" data-view="side" aria-pressed="false">橈側</button>
+    <button type="button" id="zoom-in">拡大</button>
+    <button type="button" id="zoom-out">縮小</button>
+    <button type="button" id="reset">全体表示</button>
+  </div>
+  <p class="muted">ドラッグでも回転できます。前腕の裏側にある経穴も、比較用にモデルの手前に重ねて表示します。</p>
+</section>
+<section class="panel" aria-labelledby="point-title">
+  <h2 id="point-title">経穴の確認</h2>
+  <div class="controls"><button type="button" id="compare">内関・外関の断面を見る</button></div>
+  <div class="detail">
+    <h3 id="selected-name"></h3>
+    <p id="selected-level"></p>
+    <p id="selected-state"></p>
+    <p class="muted">同じ断面の経穴</p>
+    <ul class="section-points" id="peers" aria-label="同じ断面の経穴"></ul>
+    <details id="evidence"><summary>候補座標と算出根拠</summary><p id="xyz"></p><p id="basis" class="muted"></p></details>
+  </div>
+  <h3>経穴一覧</h3>
+  <p class="muted" id="coverage"></p>
+  <div class="choices" id="choices" role="group" aria-label="前腕の経穴"></div>
+  <p id="announce" role="status" class="sr-only"></p>
+  <noscript><p>経穴ビューアの表示にはJavaScriptが必要です。</p></noscript>
+</section>
+</main>
+<footer>
+  <details><summary>出典・利用条件</summary>
+    <p>人体モデルはZ-Anatomy（Kousaku Okubo・Gauthier Kervyn、CC BY-SA 4.0）とBodyParts3D（The Database Center for Life Science、CC BY 4.0）に由来します。前腕を部分抽出し、メッシュを簡略化して経穴候補と参照断面を表示しています。</p>
+    <p>経穴定義の参照資料はユーザー提供『経絡経穴概論』です。候補位置を臨床判断や刺鍼の位置・角度・深度の決定に使わないでください。</p>
+    <p><a href="https://www.z-anatomy.com/">Z-Anatomy</a> ／ <a href="https://docs.google.com/document/d/1peWW_7IiVgTTAwcI_auv38YSJ6qGWRuTMxzzhkRpXIk/edit">Z-LICENSE</a> ／ <a href="https://github.com/socanliqi-source/Safety-Acupuncture/blob/main/LICENSE.md">ライセンス</a> ／ <a href="../data/acupoints/acupoint-coordinate-candidates.json">座標データ</a></p>
+  </details>
+</footer>
+</body>
+</html>
