@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>全身3D経穴ビューア｜安全な鍼治療 3D</title>
+<style>
+:root {color-scheme:dark;--bg:#0a0c10;--panel:#141820;--border:#65768b;--text:#fff;--muted:#d1dae7;--active:#ffd35b;--focus:#80e6ff}
+* {box-sizing:border-box}
+[hidden] {display:none!important}
+body {margin:0;background:var(--bg);color:var(--text);font:600 19px/1.55 system-ui,sans-serif}
+header,main,footer {max-width:1500px;margin:auto;padding:14px clamp(12px,3vw,28px)}
+header {display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:12px;border-bottom:1px solid var(--border)}
+header p {margin:0;color:var(--active)}
+nav {display:flex;flex-wrap:wrap;gap:14px}
+h1 {margin:0;font-size:clamp(25px,4vw,36px)}
+h2 {margin:0 0 8px;font-size:23px}
+h3 {margin:0 0 6px;font-size:20px}
+p {margin:0 0 10px}
+a {color:#a3ddff}
+main {display:grid;grid-template-columns:minmax(0,1.6fr) minmax(310px,1fr);align-items:start;gap:16px}
+.panel {padding:13px;min-width:0;border:1px solid var(--border);border-radius:12px;background:var(--panel)}
+.controls {display:flex;flex-wrap:wrap;gap:7px;margin-bottom:10px}
+button,input,select {max-width:100%;min-height:45px;background:#25303d;color:white;font:inherit;border:1px solid #8d9db3;border-radius:7px;padding:6px 10px}
+button {cursor:pointer}
+button[aria-pressed="true"],.primary {background:var(--active);color:#161109;border-color:var(--active)}
+button:disabled {opacity:.55;cursor:default}
+:focus-visible {outline:3px solid var(--focus);outline-offset:3px}
+.viewport {height:clamp(410px,68vh,760px);position:relative;border:1px solid var(--border);border-radius:9px;overflow:hidden;background:radial-gradient(ellipse,#26364d,#10151e 70%);touch-action:none}
+canvas {position:absolute;inset:0;width:100%;height:100%;display:block}
+#markers {touch-action:none}
+.overlay {position:absolute;left:8px;top:8px;padding:3px 8px;background:#10161df1;border-radius:6px;pointer-events:none;font-size:15px}
+.muted,summary {color:var(--muted);font-size:16px;font-weight:500}
+summary {cursor:pointer}
+label {display:block;margin-bottom:4px}
+input,select {display:block;width:100%;margin-bottom:10px}
+.detail {padding:12px;background:#0b0f16;border:1px solid var(--border);border-radius:8px;margin:10px 0}
+.detail h3 {color:var(--active)}
+.sr-only {position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+@media(max-width:850px){main {grid-template-columns:1fr}.viewport {min-height:360px;height:53vh}}
+</style>
+<script defer src="surface.js"></script>
+<script defer src="skeleton.js"></script>
+<script defer src="points.js"></script>
+<script defer src="viewer.js"></script>
+</head>
+<body>
+<header>
+  <div><h1>全身3D経穴ビューア</h1><p>教育用・未検証の位置候補</p></div>
+  <nav aria-label="部位別ビューア"><a href="../">督脈ビューア</a><a href="../forearm/">前腕ビューア</a></nav>
+</header>
+<main>
+<section class="panel" aria-labelledby="view-title">
+  <h2 id="view-title">人体モデル</h2>
+  <div class="controls" role="group" aria-label="表示レイヤー">
+    <button type="button" data-layer="surface" aria-pressed="true">体表</button>
+    <button type="button" data-layer="skeleton" aria-pressed="false">骨格</button>
+    <button type="button" class="primary" data-home>全身表示に戻る</button>
+  </div>
+  <div class="viewport" id="viewport">
+    <canvas id="model" aria-hidden="true"></canvas>
+    <canvas id="markers" tabindex="0" aria-label="全身の3D人体モデル。矢印キーで回転、シフトと矢印で移動、プラスとマイナスで拡大縮小。経穴一覧から選ぶと、その位置へ移動します。"></canvas>
+    <span class="overlay" id="view-state" aria-hidden="true">全身・正面</span>
+  </div>
+  <div class="controls" style="margin-top:10px" role="group" aria-label="視点操作">
+    <button type="button" data-view="front" aria-pressed="true">正面</button>
+    <button type="button" data-view="back" aria-pressed="false">背面</button>
+    <button type="button" id="pan" aria-pressed="false">ドラッグで視点移動</button>
+    <button type="button" id="zoom-in">拡大</button>
+    <button type="button" id="zoom-out">縮小</button>
+  </div>
+  <p class="muted">ピンチで拡大・縮小し、2本指で視点を移動できます。1本指のドラッグは回転です。マーカーは比較しやすいようモデルの手前に表示します。</p>
+  <p class="muted" id="rendering" hidden></p>
+</section>
+<section class="panel" aria-labelledby="point-title">
+  <h2 id="point-title">経穴に寄る</h2>
+  <div class="controls" role="group" aria-label="確認する経穴">
+    <button type="button" data-shortcut="GV12">身柱を見る</button>
+    <button type="button" data-shortcut="PC6">内関を見る</button>
+    <button type="button" id="compare">内関・外関を比較</button>
+  </div>
+  <div class="controls" role="group" aria-label="左右の経穴">
+    <button type="button" data-side="left" aria-pressed="true">左側の経穴</button>
+    <button type="button" data-side="right" aria-pressed="false">右側の経穴</button>
+  </div>
+  <label for="find">経穴名・読み・番号で絞り込む</label>
+  <input id="find" type="search" autocomplete="off" placeholder="内関、ないかん、PC6">
+  <label for="point">座標候補のある経穴</label>
+  <select id="point"></select>
+  <p class="muted" id="result-count"></p>
+  <div class="controls">
+    <button type="button" id="focus" disabled>選んだ経穴に寄る</button>
+  </div>
+  <div class="detail">
+    <h3 id="selected-name">全身表示</h3>
+    <p id="selected-info">経穴を選ぶと、その位置へ寄ります。</p>
+    <div class="controls" id="section-choices" aria-label="同じ断面の経穴" role="group" hidden></div>
+    <details id="details" hidden><summary>候補座標と算出根拠</summary><p id="coords"></p><p class="muted" id="basis"></p></details>
+  </div>
+  <p class="muted">背部・腹部・前腕・下肢など、既存の候補149点を収録しています。</p>
+  <p id="announce" role="status" class="sr-only"></p>
+  <noscript><p>3D表示にはJavaScriptが必要です。</p></noscript>
+</section>
+</main>
+<footer>
+<details><summary>出典・利用条件</summary>
+  <p>人体モデル：Z-Anatomy（Kousaku Okubo・Gauthier Kervyn、CC BY-SA 4.0）およびBodyParts3D（The Database Center for Life Science、CC BY 4.0）。全身の体表・骨格メッシュを簡略化し、モデル上の未検証の座標候補を追加しています。</p>
+  <p>経穴の参照資料：提供された『経絡経穴概論』。臨床判断や刺鍼の位置・角度・深度の決定には使用できません。</p>
+  <p><a href="https://www.z-anatomy.com/">Z-Anatomy</a> ／ <a href="https://docs.google.com/document/d/1peWW_7IiVgTTAwcI_auv38YSJ6qGWRuTMxzzhkRpXIk/edit">Z-LICENSE</a> ／ <a href="https://github.com/socanliqi-source/Safety-Acupuncture/blob/main/LICENSE.md">ライセンス</a> ／ <a href="../data/acupoints/acupoint-coordinate-candidates.json">座標データ</a></p>
+</details>
+</footer>
+</body>
+</html>
