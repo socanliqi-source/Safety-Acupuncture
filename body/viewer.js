@@ -83,14 +83,21 @@ function centerHome() {
   selected=null; comparison=false;
   updateDetails(); view("front");
 }
+let previousFrame;
 function updateView() {
-  el("view-state").textContent=viewNames[frame]+"・"+Math.round(100*zoom)+"%";
-  el("zoom-in").disabled=zoom>=16;
-  el("zoom-out").disabled=zoom<=0.65;
-  pressed("[data-view]","view",frame);
+  const status = el("view-state");
+  const text = viewNames[frame] + "・" + Math.round(100 * zoom) + "%";
+  if (status.textContent !== text) status.textContent = text;
+  const zoomIn = el("zoom-in");
+  const zoomOut = el("zoom-out");
+  if (zoomIn.disabled !== (zoom >= 16)) zoomIn.disabled = zoom >= 16;
+  if (zoomOut.disabled !== (zoom <= 0.65)) zoomOut.disabled = zoom <= 0.65;
+  if (previousFrame !== frame) {
+    pressed("[data-view]", "view", frame);
+    previousFrame = frame;
+  }
   schedule();
-}
-function pressed(selector,key,value) {
+}function pressed(selector,key,value) {
   for(const button of document.querySelectorAll(selector))button.setAttribute("aria-pressed",String(button.dataset[key]===value));
 }
 function schedule() {
