@@ -24,7 +24,7 @@ button { min-height:46px; background:#252d39; color:white; border:1px solid #809
 button[aria-pressed="true"] { color:#16100a; background:var(--amber); border-color:var(--amber); }
 :focus-visible { outline:3px solid var(--cyan); outline-offset:3px; }
 .viewport { position:relative; height:clamp(380px,61vh,670px); border-radius:10px; border:1px solid var(--line); overflow:hidden; background:radial-gradient(ellipse,#233247,#10161f 66%,#0b0f15); }
-canvas { display:block; width:100%; height:100%; touch-action:none; }
+canvas { position:absolute; inset:0; display:block; width:100%; height:100%; touch-action:none; }
 .viewport-label { position:absolute; top:10px; left:10px; font-size:16px; padding:3px 9px; border-radius:6px; background:#10161ded; pointer-events:none; }
 .legend { display:flex; flex-wrap:wrap; gap:8px 16px; margin:8px 0 12px; color:var(--muted); font-size:16px; }
 .legend span { white-space:nowrap; }
@@ -45,6 +45,7 @@ details summary { cursor:pointer; }
 @media (max-width:820px){ main { grid-template-columns:1fr; } .viewport { height:50vh; min-height:350px; } }
 </style>
 <script defer src="model.js"></script>
+<script defer src="../mesh-renderer.js"></script>
 <script defer src="viewer.js"></script>
 </head>
 <body>
@@ -66,6 +67,7 @@ details summary { cursor:pointer; }
     <button type="button" id="artery" aria-pressed="false">橈骨動脈</button>
   </div>
   <div class="viewport">
+    <canvas id="mesh" aria-hidden="true"></canvas>
     <canvas id="model" tabindex="0" aria-label="前腕の3Dモデル。左右の矢印キーで回転、上下で傾き、プラスとマイナスで拡大縮小。経穴一覧で各位置を選べます。"></canvas>
     <span class="viewport-label" id="view-caption" aria-hidden="true"></span>
   </div>

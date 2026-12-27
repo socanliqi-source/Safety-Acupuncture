@@ -4,6 +4,8 @@ const data = window.forearmData;
 const byId = id => document.getElementById(id);
 const canvas = byId("model");
 const context = canvas.getContext("2d");
+const meshCanvas = byId("mesh");
+const gl = meshCanvas.getContext("webgl", { alpha: true, antialias: true });
 const sortedPoints = [...data.points].sort((a, b) => a.distance - b.distance || a.code.localeCompare(b.code));
 const pointIndex = new Map(data.points.map(point => [point.code, point]));
 const cameras = { front: 0, back: Math.PI, side: Math.PI / 2 };
@@ -28,6 +30,7 @@ let zoom = 1;
 let width = 1;
 let height = 1;
 let queued = false;
+let renderer = null;
 let hitPoints = [];
 let drag = null;
 const buttons = new Map();
@@ -80,16 +83,41 @@ function meshView() {
   return arm().meshes.filter(mesh => mesh.layer === layer);
 }
 
-function projection() {
+const center = [0, 0, 0.5];
+
+function cameraBasis() {
   const c = Math.cos(yaw), s = Math.sin(yaw), cp = Math.cos(pitch), sp = Math.sin(pitch);
-  const scale = Math.min(height / 1.33, width / 0.65) * zoom;
-  return ([x, y, z]) => {
-    const depth = x * s + y * c;
-    const up = z - 0.5;
-    return [width / 2 + (x * c - y * s) * scale,
-      height / 2 - (up * cp - depth * sp) * scale,
-      depth * cp + up * sp];
+  return { right: [c, -s, 0], up: [-s * sp, -c * sp, cp], depth: [s * cp, c * cp, sp] };
+}
+
+function projection({ right, up, depth }, scale) {
+  const dot = (a, b) => a[0] * b[0] + a[1] * b[1] + a[2] * b[2];
+  return point => {
+    const offset = [point[0], point[1], point[2] - center[2]];
+    return [width / 2 + dot(offset, right) * scale,
+      height / 2 - dot(offset, up) * scale, dot(offset, depth)];
   };
+}
+
+function initRenderer() {
+  try {
+    if (!gl) return;
+    const groups = {};
+    for (const [name, arm] of Object.entries(data.arms)) {
+      for (const layer of Object.keys(colors)) {
+        groups[name + ":" + layer] = arm.meshes.filter(mesh => mesh.layer === layer).map(mesh => ({
+          meshes: [mesh],
+          color: colors[layer][layer === "surface" ? 0 : mesh.part].map(value => value / 255),
+          smooth: layer !== "bone",
+        }));
+      }
+    }
+    renderer = createMeshRenderer(gl, groups);
+  } catch {
+    renderer = null;
+  } finally {
+    meshCanvas.style.visibility = renderer ? "visible" : "hidden";
+  }
 }
 
 function polygon(vertices) {
@@ -187,9 +215,16 @@ function drawMarkers(project) {
 
 function draw() {
   if (!context) return;
-  const project = projection();
+  const basis = cameraBasis();
+  const scale = Math.min(height / 1.33, width / 0.65) * zoom;
+  const project = projection(basis, scale);
   context.clearRect(0,0,width,height);
-  drawMeshes(project);
+  if (renderer) {
+    const layers = layer === "soft" ? ["bone", "soft"] : [layer];
+    renderer(layers.map(name => side + ":" + name), center, basis, 2 * scale / width, 2 * scale / height);
+  } else {
+    drawMeshes(project);
+  }
   drawSection(project);
   drawArtery(project);
   drawMarkers(project);
@@ -323,6 +358,18 @@ canvas.addEventListener("keydown", e => {
     updateCamera();
   }
 });
+meshCanvas.addEventListener("webglcontextlost", event => {
+  event.preventDefault();
+  renderer = null;
+  meshCanvas.style.visibility = "hidden";
+  schedule();
+});
+meshCanvas.addEventListener("webglcontextrestored", () => {
+  initRenderer();
+  schedule();
+});
+initRenderer();
+
 new ResizeObserver(() => {
   const ratio=Math.min(2,window.devicePixelRatio||1);
   width=canvas.clientWidth; height=canvas.clientHeight;
