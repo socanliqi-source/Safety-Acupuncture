@@ -1,0 +1,443 @@
+{
+  "schema_version": "1.0",
+  "source_model": "Z-Anatomy_skeletal.glb and Z-Anatomy_regions.glb",
+  "source_text": "ユーザー提供 経絡経穴概論 pp.38–44",
+  "coordinate_system": "Blender world XYZ (meters; +X left, +Y posterior, +Z superior); glTF maps (x,z,-y)",
+  "method": "上下棘突起の後方端の高さの中点を後正中線上の体表メッシュへ投影。骨性基準点は上下の後方端の中点を正中に補正。",
+  "status": "candidate_unvalidated",
+  "warning": "実際の陥凹位置、刺鍼位置、深度、臨床安全性は未検証。",
+  "points": [
+    {
+      "id": "GV3",
+      "name": "腰陽関",
+      "reading": "こしようかん",
+      "superior": "L4",
+      "inferior": "L5",
+      "point": [
+        0.0,
+        0.0952036,
+        0.9932965
+      ],
+      "bone_reference": [
+        0.0,
+        0.0683515,
+        0.9932965
+      ],
+      "upper_tip": [
+        0.0,
+        0.0662188,
+        1.0039911
+      ],
+      "lower_tip": [
+        -0.0,
+        0.0704843,
+        0.9826019
+      ],
+      "surface_object": "Vertebral region.l",
+      "method": "posterior_ray_at_midpoint_height",
+      "source_page": 38,
+      "status": "candidate_unvalidated",
+      "position_gltf_world": [
+        0.0,
+        0.9932965,
+        -0.0952036
+      ]
+    },
+    {
+      "id": "GV4",
+      "name": "命門",
+      "reading": "めいもん",
+      "superior": "L2",
+      "inferior": "L3",
+      "point": [
+        0.0,
+        0.0879958,
+        1.043148
+      ],
+      "bone_reference": [
+        0.0,
+        0.0656486,
+        1.043148
+      ],
+      "upper_tip": [
+        -0.0,
+        0.0656551,
+        1.0563625
+      ],
+      "lower_tip": [
+        1.03e-05,
+        0.065642,
+        1.0299336
+      ],
+      "surface_object": "Vertebral region.l",
+      "method": "posterior_ray_at_midpoint_height",
+      "source_page": 40,
+      "status": "candidate_unvalidated",
+      "position_gltf_world": [
+        0.0,
+        1.043148,
+        -0.0879958
+      ]
+    },
+    {
+      "id": "GV5",
+      "name": "懸枢",
+      "reading": "けんすう",
+      "superior": "L1",
+      "inferior": "L2",
+      "point": [
+        0.0,
+        0.087287,
+        1.0723157
+      ],
+      "bone_reference": [
+        0.0,
+        0.0682143,
+        1.0723157
+      ],
+      "upper_tip": [
+        -0.0001512,
+        0.0707736,
+        1.0882688
+      ],
+      "lower_tip": [
+        -0.0,
+        0.0656551,
+        1.0563625
+      ],
+      "surface_object": "Vertebral region.l",
+      "method": "posterior_ray_at_midpoint_height",
+      "source_page": 40,
+      "status": "candidate_unvalidated",
+      "position_gltf_world": [
+        0.0,
+        1.0723157,
+        -0.087287
+      ]
+    },
+    {
+      "id": "GV6",
+      "name": "脊中",
+      "reading": "せきちゅう",
+      "superior": "T11",
+      "inferior": "T12",
+      "point": [
+        0.0,
+        0.0934501,
+        1.1369598
+      ],
+      "bone_reference": [
+        0.0,
+        0.0807425,
+        1.1369598
+      ],
+      "upper_tip": [
+        0.0,
+        0.0844007,
+        1.1539268
+      ],
+      "lower_tip": [
+        -0.0,
+        0.0770843,
+        1.1199929
+      ],
+      "surface_object": "Vertebral region.l",
+      "method": "posterior_ray_at_midpoint_height",
+      "source_page": 40,
+      "status": "candidate_unvalidated",
+      "position_gltf_world": [
+        0.0,
+        1.1369598,
+        -0.0934501
+      ]
+    },
+    {
+      "id": "GV7",
+      "name": "中枢",
+      "reading": "ちゅうすう",
+      "superior": "T10",
+      "inferior": "T11",
+      "point": [
+        0.0,
+        0.0991566,
+        1.1637944
+      ],
+      "bone_reference": [
+        0.0,
+        0.0882141,
+        1.1637944
+      ],
+      "upper_tip": [
+        -0.0011549,
+        0.0920276,
+        1.1736619
+      ],
+      "lower_tip": [
+        0.0,
+        0.0844007,
+        1.1539268
+      ],
+      "surface_object": "Vertebral region.l",
+      "method": "posterior_ray_at_midpoint_height",
+      "source_page": 40,
+      "status": "candidate_unvalidated",
+      "position_gltf_world": [
+        0.0,
+        1.1637944,
+        -0.0991566
+      ]
+    },
+    {
+      "id": "GV8",
+      "name": "筋縮",
+      "reading": "きんしゅく",
+      "superior": "T9",
+      "inferior": "T10",
+      "point": [
+        0.0,
+        0.1048074,
+        1.1923983
+      ],
+      "bone_reference": [
+        0.0,
+        0.0942316,
+        1.1923983
+      ],
+      "upper_tip": [
+        0.0,
+        0.0964356,
+        1.2111347
+      ],
+      "lower_tip": [
+        -0.0011549,
+        0.0920276,
+        1.1736619
+      ],
+      "surface_object": "Vertebral region.l",
+      "method": "posterior_ray_at_midpoint_height",
+      "source_page": 42,
+      "status": "candidate_unvalidated",
+      "position_gltf_world": [
+        0.0,
+        1.1923983,
+        -0.1048074
+      ]
+    },
+    {
+      "id": "GV9",
+      "name": "至陽",
+      "reading": "しよう",
+      "superior": "T7",
+      "inferior": "T8",
+      "point": [
+        0.0,
+        0.1160792,
+        1.2505698
+      ],
+      "bone_reference": [
+        0.0,
+        0.0992604,
+        1.2505698
+      ],
+      "upper_tip": [
+        0.0003157,
+        0.0982514,
+        1.2658094
+      ],
+      "lower_tip": [
+        0.0,
+        0.1002693,
+        1.2353303
+      ],
+      "surface_object": "Vertebral region.l",
+      "method": "posterior_ray_at_midpoint_height",
+      "source_page": 42,
+      "status": "candidate_unvalidated",
+      "position_gltf_world": [
+        0.0,
+        1.2505698,
+        -0.1160792
+      ]
+    },
+    {
+      "id": "GV10",
+      "name": "霊台",
+      "reading": "れいだい",
+      "superior": "T6",
+      "inferior": "T7",
+      "point": [
+        0.0,
+        0.1192169,
+        1.2768387
+      ],
+      "bone_reference": [
+        0.0,
+        0.0991931,
+        1.2768387
+      ],
+      "upper_tip": [
+        -0.0006879,
+        0.1001347,
+        1.2878679
+      ],
+      "lower_tip": [
+        0.0003157,
+        0.0982514,
+        1.2658094
+      ],
+      "surface_object": "Vertebral region.l",
+      "method": "posterior_ray_at_midpoint_height",
+      "source_page": 42,
+      "status": "candidate_unvalidated",
+      "position_gltf_world": [
+        0.0,
+        1.2768387,
+        -0.1192169
+      ]
+    },
+    {
+      "id": "GV11",
+      "name": "神道",
+      "reading": "しんどう",
+      "superior": "T5",
+      "inferior": "T6",
+      "point": [
+        0.0,
+        0.1208191,
+        1.306886
+      ],
+      "bone_reference": [
+        0.0,
+        0.0997386,
+        1.306886
+      ],
+      "upper_tip": [
+        1e-07,
+        0.0993425,
+        1.3259041
+      ],
+      "lower_tip": [
+        -0.0006879,
+        0.1001347,
+        1.2878679
+      ],
+      "surface_object": "Vertebral region.l",
+      "method": "posterior_ray_at_midpoint_height",
+      "source_page": 42,
+      "status": "candidate_unvalidated",
+      "position_gltf_world": [
+        0.0,
+        1.306886,
+        -0.1208191
+      ]
+    },
+    {
+      "id": "GV12",
+      "name": "身柱",
+      "reading": "しんちゅう",
+      "superior": "T3",
+      "inferior": "T4",
+      "point": [
+        0.0,
+        0.1130894,
+        1.3706312
+      ],
+      "bone_reference": [
+        0.0,
+        0.1006613,
+        1.3706312
+      ],
+      "upper_tip": [
+        -0.0004174,
+        0.1004014,
+        1.3801199
+      ],
+      "lower_tip": [
+        0.0003638,
+        0.1009212,
+        1.3611426
+      ],
+      "surface_object": "Vertebral region.l",
+      "method": "posterior_ray_at_midpoint_height",
+      "source_page": 44,
+      "status": "candidate_unvalidated",
+      "position_gltf_world": [
+        0.0,
+        1.3706312,
+        -0.1130894
+      ]
+    },
+    {
+      "id": "GV13",
+      "name": "陶道",
+      "reading": "とうどう",
+      "superior": "T1",
+      "inferior": "T2",
+      "point": [
+        0.0,
+        0.1051109,
+        1.4155655
+      ],
+      "bone_reference": [
+        0.0,
+        0.0863462,
+        1.4155655
+      ],
+      "upper_tip": [
+        -0.002298,
+        0.0834442,
+        1.4259844
+      ],
+      "lower_tip": [
+        -0.0014725,
+        0.0892482,
+        1.4051466
+      ],
+      "surface_object": "Vertebral region.l",
+      "method": "posterior_ray_at_midpoint_height",
+      "source_page": 44,
+      "status": "candidate_unvalidated",
+      "position_gltf_world": [
+        0.0,
+        1.4155655,
+        -0.1051109
+      ]
+    },
+    {
+      "id": "GV14",
+      "name": "大椎",
+      "reading": "だいつい",
+      "superior": "C7",
+      "inferior": "T1",
+      "point": [
+        0.0,
+        0.0980321,
+        1.434671
+      ],
+      "bone_reference": [
+        0.0,
+        0.0803353,
+        1.434671
+      ],
+      "upper_tip": [
+        -0.0,
+        0.0772264,
+        1.4433577
+      ],
+      "lower_tip": [
+        -0.002298,
+        0.0834442,
+        1.4259844
+      ],
+      "surface_object": "Posterior region of neck.l",
+      "method": "posterior_ray_at_midpoint_height",
+      "source_page": 44,
+      "status": "candidate_unvalidated",
+      "position_gltf_world": [
+        0.0,
+        1.434671,
+        -0.0980321
+      ]
+    }
+  ]
+}
