@@ -83,14 +83,21 @@ function centerHome() {
   selected=null; comparison=false;
   updateDetails(); view("front");
 }
+let previousFrame;
 function updateView() {
-  el("view-state").textContent=viewNames[frame]+"・"+Math.round(100*zoom)+"%";
-  el("zoom-in").disabled=zoom>=16;
-  el("zoom-out").disabled=zoom<=0.65;
-  pressed("[data-view]","view",frame);
+  const status = el("view-state");
+  const text = viewNames[frame] + "・" + Math.round(100 * zoom) + "%";
+  if (status.textContent !== text) status.textContent = text;
+  const zoomIn = el("zoom-in");
+  const zoomOut = el("zoom-out");
+  if (zoomIn.disabled !== (zoom >= 16)) zoomIn.disabled = zoom >= 16;
+  if (zoomOut.disabled !== (zoom <= 0.65)) zoomOut.disabled = zoom <= 0.65;
+  if (previousFrame !== frame) {
+    pressed("[data-view]", "view", frame);
+    previousFrame = frame;
+  }
   schedule();
-}
-function pressed(selector,key,value) {
+}function pressed(selector,key,value) {
   for(const button of document.querySelectorAll(selector))button.setAttribute("aria-pressed",String(button.dataset[key]===value));
 }
 function schedule() {
@@ -100,60 +107,16 @@ function schedule() {
 }
 
 function createRenderer() {
-  if(!gl) return null;
-  function shader(type,source) {
-    const s=gl.createShader(type);gl.shaderSource(s,source);gl.compileShader(s);
-    if(!gl.getShaderParameter(s,gl.COMPILE_STATUS))throw new Error(gl.getShaderInfoLog(s));
-    return s;
-  }
-  const program=gl.createProgram();
-  gl.attachShader(program,shader(gl.VERTEX_SHADER,`
-    attribute vec3 aPos, aNormal;
-    uniform vec3 uCenter, uRight, uUp, uDepth;
-    uniform vec2 uScale;
-    uniform vec3 uColor;
-    varying vec3 shade;
-    void main() {
-      vec3 p = aPos-uCenter;
-      gl_Position = vec4(dot(p,uRight)*uScale.x,dot(p,uUp)*uScale.y,-dot(p,uDepth)*0.3,1.0);
-      float l=0.46+0.54*abs(dot(normalize(aNormal),normalize(uDepth+uUp*0.48-uRight*0.28)));
-      shade=uColor*l;
-    }`));
-  gl.attachShader(program,shader(gl.FRAGMENT_SHADER,`
-    precision mediump float;
-    varying vec3 shade;
-    void main(){gl_FragColor=vec4(shade,1.0);}
-  `));
-  gl.linkProgram(program);
-  if(!gl.getProgramParameter(program,gl.LINK_STATUS))throw new Error(gl.getProgramInfoLog(program));
-  const buffers={};
-  for(const [name,meshes] of Object.entries(anatomy)){
-    const values=[];
-    for(const mesh of meshes)for(const [i,j,k] of mesh.f){
-      const p=mesh.v[i],q=mesh.v[j],r=mesh.v[k];
-      const normal=unit(cross(minus(q,p),minus(r,p)));
-      if(!Math.hypot(...normal))continue;
-      for(const point of [p,q,r])values.push(...point,...normal);
-    }
-    const buffer=gl.createBuffer();gl.bindBuffer(gl.ARRAY_BUFFER,buffer);
-    gl.bufferData(gl.ARRAY_BUFFER,new Float32Array(values),gl.STATIC_DRAW);
-    buffers[name]={buffer,count:values.length/6};
-  }
-  gl.clearColor(0,0,0,0);gl.enable(gl.DEPTH_TEST);gl.depthFunc(gl.LEQUAL);
-  const pos=gl.getAttribLocation(program,"aPos"),normal=gl.getAttribLocation(program,"aNormal");
-  const locations=Object.fromEntries(["uCenter","uRight","uUp","uDepth","uColor","uScale"].map(name=>[name,gl.getUniformLocation(program,name)]));
-  return (basis,k)=>{
-    const b=buffers[layer];
-    gl.viewport(0,0,canvas.width,canvas.height);gl.clear(gl.COLOR_BUFFER_BIT|gl.DEPTH_BUFFER_BIT);
-    gl.useProgram(program);gl.bindBuffer(gl.ARRAY_BUFFER,b.buffer);
-    gl.enableVertexAttribArray(pos);gl.enableVertexAttribArray(normal);
-    gl.vertexAttribPointer(pos,3,gl.FLOAT,false,24,0);gl.vertexAttribPointer(normal,3,gl.FLOAT,false,24,12);
-    for(const [name,value] of Object.entries({uCenter:center,uRight:basis.right,uUp:basis.up,uDepth:basis.depth,uColor:color[layer]})){
-      gl.uniform3fv(locations[name],value);
-    }
-    gl.uniform2f(locations.uScale,2*k/width,2*k/height);
-    gl.drawArrays(gl.TRIANGLES,0,b.count);
-  };
+  if (!gl) return null;
+  const groups = Object.fromEntries(Object.entries(anatomy).map(([name, meshes]) => [
+    name, [{
+      meshes: meshes.map(({ v, f }) => ({ vertices: v, faces: f })),
+      color: color[name],
+      smooth: name === "surface",
+    }],
+  ]));
+  const render = createMeshRenderer(gl, groups);
+  return (basis, scale) => render([layer], center, basis, 2 * scale / width, 2 * scale / height);
 }
 
 function polygon(points) {

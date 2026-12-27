@@ -20,12 +20,64 @@ const D=JSON.parse(document.getElementById("data").textContent), $=id=>document.
 let selected=D.points.find(p=>p.id==="GV9"),layer="bone",ref=false,yaw=0,pitch=0,zoom=1,centerZ=1.21;
 const canvas=$("glCanvas"),overlay=$("markers"),ctx=overlay.getContext("2d"),gl=canvas.getContext("webgl",{alpha:true,antialias:true});
 let program=null,groups={},W=1,H=1,dpr=1,projected=[],pending=false;
-const vertexSource="attribute vec3 aPos;attribute vec3 aNormal;uniform float uYaw,uPitch,uScale,uAspect,uZ;uniform vec3 uColor;varying vec3 vColor;void main(){vec3 p=aPos-vec3(0.,0.,uZ);float c=cos(uYaw),s=sin(uYaw),cp=cos(uPitch),sp=sin(uPitch);float x=-p.x*c+p.y*s;float d=p.x*s+p.y*c;float z=p.z*cp-d*sp;float dep=d*cp+p.z*sp;gl_Position=vec4(x*uScale/uAspect,z*uScale,-dep,1.);vec3 n=normalize(aNormal);vec3 l=normalize(vec3(-.3,.8,.6));float light=.45+.55*abs(dot(n,l));vColor=uColor*light;}";
-const fragmentSource="precision mediump float;varying vec3 vColor;void main(){gl_FragColor=vec4(vColor,1.);}";
+function appendMeshVertices(values, vertices, faces, smooth) {
+  // Average area-weighted face normals within each anatomical mesh.
+  const normals = smooth ? vertices.map(() => [0, 0, 0]) : null;
+  const triangles = [];
+  for (const face of faces) {
+    const [p, q, r] = face.map(index => vertices[index]);
+    const [ux, uy, uz] = q.map((value, axis) => value - p[axis]);
+    const [vx, vy, vz] = r.map((value, axis) => value - p[axis]);
+    const normal = [uy * vz - uz * vy, uz * vx - ux * vz, ux * vy - uy * vx];
+    const length = Math.hypot(...normal);
+    if (!length) continue;
+    triangles.push({ face, normal: normal.map(value => value / length) });
+    if (!normals) continue;
+    for (const index of face) {
+      for (let axis = 0; axis < 3; axis++) normals[index][axis] += normal[axis];
+    }
+  }
+  const unitNormals = normals?.map(normal => {
+    const length = Math.hypot(...normal);
+    return length ? normal.map(value => value / length) : null;
+  });
+  for (const { face, normal } of triangles) {
+    for (const index of face) values.push(...vertices[index], ...(unitNormals?.[index] ?? normal));
+  }
+}
+
+const vertexSource = `
+  attribute vec3 aPos, aNormal;
+  uniform float uYaw, uPitch, uScale, uAspect, uZ;
+  varying vec3 vNormal;
+  void main() {
+    vec3 p = aPos - vec3(0., 0., uZ);
+    float c = cos(uYaw), s = sin(uYaw), cp = cos(uPitch), sp = sin(uPitch);
+    float x = -p.x*c + p.y*s;
+    float d = p.x*s + p.y*c;
+    float z = p.z*cp - d*sp;
+    float dep = d*cp + p.z*sp;
+    gl_Position = vec4(x*uScale/uAspect, z*uScale, -dep, 1.);
+    vNormal = aNormal;
+  }
+`;
+const fragmentSource = `
+  precision mediump float;
+  uniform vec3 uColor;
+  varying vec3 vNormal;
+  void main() {
+    vec3 lightDirection = normalize(vec3(-.3, .8, .6));
+    float light = .45 + .55 * abs(dot(normalize(vNormal), lightDirection));
+    gl_FragColor = vec4(uColor * light, 1.);
+  }
+`;
 function compile(type,src){let s=gl.createShader(type);gl.shaderSource(s,src);gl.compileShader(s);if(!gl.getShaderParameter(s,gl.COMPILE_STATUS))throw Error(gl.getShaderInfoLog(s));return s}
 function setup(){if(!gl){$("error").hidden=false;$("error").textContent="WebGLが利用できないため、簡易3D描画に切り替えました。";return}
 program=gl.createProgram();gl.attachShader(program,compile(gl.VERTEX_SHADER,vertexSource));gl.attachShader(program,compile(gl.FRAGMENT_SHADER,fragmentSource));gl.linkProgram(program);if(!gl.getProgramParameter(program,gl.LINK_STATUS))throw Error(gl.getProgramInfoLog(program));
-let lists={spine:[],bone:[],surface:[]};for(let m of D.meshes){let a=lists[m.layer];for(let f of m.faces){let p=m.vertices[f[0]],q=m.vertices[f[1]],r=m.vertices[f[2]],u=q.map((x,i)=>x-p[i]),v=r.map((x,i)=>x-p[i]),n=[u[1]*v[2]-u[2]*v[1],u[2]*v[0]-u[0]*v[2],u[0]*v[1]-u[1]*v[0]];let len=Math.hypot(...n)||1;n=n.map(x=>x/len);for(let point of [p,q,r])a.push(...point,...n)}}
+const lists = { spine: [], bone: [], surface: [] };
+for (const mesh of D.meshes) {
+  appendMeshVertices(lists[mesh.layer], mesh.vertices, mesh.faces, mesh.layer === "surface");
+}
 for(let [k,a] of Object.entries(lists)){let b=gl.createBuffer();gl.bindBuffer(gl.ARRAY_BUFFER,b);gl.bufferData(gl.ARRAY_BUFFER,new Float32Array(a),gl.STATIC_DRAW);groups[k]={buffer:b,count:a.length/6}}
 gl.enable(gl.DEPTH_TEST);gl.depthFunc(gl.LEQUAL);gl.clearColor(0,0,0,0);gl.useProgram(program);}
 function scale(){return 2.35*zoom}
